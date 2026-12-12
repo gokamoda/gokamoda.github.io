@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://gokamoda.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://gokamoda.github.io/" rel="alternate" type="text/html" /><updated>2026-11-26T08:53:23+00:00</updated><id>https://gokamoda.github.io/feed.xml</id><title type="html">Go Kamoda</title><subtitle>This is Go Kamoda&apos;s profile page. He is a Ph.D. Student of SOKENDAI at NINJAL, researching computational linguistics and natural language processing. Checkout for his publications, posts, and more.</subtitle><author><name>Go Kamoda</name><email>gokamoda@gmail.com</email></author><entry><title type="html">✅ Paper accepted to Findings of EACL 2027</title><link href="https://gokamoda.github.io/news/eacl2027-findings-accept/" rel="alternate" type="text/html" title="✅ Paper accepted to Findings of EACL 2027" /><published>2026-11-13T00:00:00+00:00</published><updated>2026-11-13T00:00:00+00:00</updated><id>https://gokamoda.github.io/news/eacl2027-findings-accept</id><content type="html" xml:base="https://gokamoda.github.io/news/eacl2027-findings-accept/"><![CDATA[<p>We are pleased to announce that our paper has been accepted to Findings of EACL 2027.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://gokamoda.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://gokamoda.github.io/" rel="alternate" type="text/html" /><updated>2026-12-12T18:35:33+00:00</updated><id>https://gokamoda.github.io/feed.xml</id><title type="html">Go Kamoda</title><subtitle>This is Go Kamoda&apos;s profile page. He is a Ph.D. Student of SOKENDAI at NINJAL, researching computational linguistics and natural language processing. Checkout for his publications, posts, and more.</subtitle><author><name>Go Kamoda</name><email>gokamoda@gmail.com</email></author><entry><title type="html">✅ Paper accepted to Findings of EACL 2027</title><link href="https://gokamoda.github.io/news/eacl2027-findings-accept/" rel="alternate" type="text/html" title="✅ Paper accepted to Findings of EACL 2027" /><published>2026-11-13T00:00:00+00:00</published><updated>2026-11-13T00:00:00+00:00</updated><id>https://gokamoda.github.io/news/eacl2027-findings-accept</id><content type="html" xml:base="https://gokamoda.github.io/news/eacl2027-findings-accept/"><![CDATA[<p>We are pleased to announce that our paper has been accepted to Findings of EACL 2027.</p>
 
 <div>
   <ul>
@@ -34,6 +34,7 @@
 In
 <i>Findings of the Association for Computational Linguistics: EACL 2027 (to appear)</i>.
 
+
     <br />
     <span class="link-row"><a href="https://arxiv.org/abs/2606.03982" target="_blank" class="link-btn btn">
         
@@ -41,6 +42,7 @@ In
         
         arXiv
     </a></span>
+
 
     </li>
   </ul>
@@ -92,13 +94,22 @@ In
 In
 <i>The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)</i>.
 
+    <strong>(Poster)</strong>
+
+
     <br />
-    <span class="link-row"><a href="https://arxiv.org/abs/2609.09085" target="_blank" class="link-btn btn">
+    <span class="link-row"><a href="https://aclanthology.org/2026.emnlp-main.1366/" target="_blank" class="link-btn btn">
+        
+        <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+        
+        ACL Anthology
+    </a><a href="https://arxiv.org/abs/2609.09085" target="_blank" class="link-btn btn">
         
         <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
         
         arXiv
     </a></span>
+
 
     </li>
   </ul>
@@ -125,9 +136,8 @@ In
 (2026).<br />
 <strong>大規模言語モデルにおける文内Attentionメカニズムの分析</strong>.<br />
 第21回言語処理若手シンポジウム (YANS).
-
     <br />
-        <i data-award-date="2026-08" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://yans.anlp.jp/entry/award" target="_blank">奨励賞 (22/231)</a>
+        <i data-award-venue="YANS 2026" data-award-date="2026-08" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://yans.anlp.jp/entry/award" target="_blank">奨励賞 (22/231)</a>
 
 
     <br />
@@ -161,7 +171,6 @@ In
 (2026).<br />
 <strong>大規模言語モデルにおける文内Attentionメカニズムの分析</strong>.<br />
 第21回言語処理若手シンポジウム (YANS).
-
 
     <br />
     <span class="link-row"><a href="https://yans.anlp.jp/entry/yans2026program" target="_blank" class="link-btn btn">
@@ -211,6 +220,7 @@ In
 In
 <i>Forty-third International Conference on Machine Learning</i>.
 
+
     <br />
     <span class="link-row"><a href="https://softmatcha.github.io/v2/" target="_blank" class="link-btn btn">
         
@@ -223,6 +233,7 @@ In
         
         arXiv
     </a></span>
+
 
     </li>
   </ul>
@@ -281,9 +292,8 @@ In
 (2026).<br />
 <strong>SoftMatcha 2: 1兆語規模コーパスの超高速かつ柔らかい検索</strong>.<br />
 言語処理学会 第32回年次大会.
-
     <br />
-        <i data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 優秀賞 (13/789件)</a>
+        <i data-award-venue="NLP 2026" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 優秀賞 (13/789件)</a>
 
 
     <br />
@@ -344,9 +354,8 @@ In
 (2026).<br />
 <strong>Attention Sink および Massive Activation の発生機序の分解</strong>.<br />
 言語処理学会 第32回年次大会.
-
     <br />
-        <i data-include-in-awards="false" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 若手奨励賞 (21/517件)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
+        <i data-award-venue="NLP 2026" data-include-in-awards="false" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 若手奨励賞 (21/517件)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
 
 
     <br />
@@ -395,9 +404,8 @@ In
 (2026).<br />
 <strong>注意機構における Attention Sink のバイアス項的解釈</strong>.<br />
 言語処理学会 第32回年次大会.
-
     <br />
-        <i data-include-in-awards="false" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 若手奨励賞 (21/517件)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
+        <i data-award-venue="NLP 2026" data-include-in-awards="false" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 若手奨励賞 (21/517件)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
 
 
     <br />
@@ -451,9 +459,8 @@ In
 (2026).<br />
 <strong>SoftMatcha 2: 1兆語規模コーパスの超高速かつ柔らかい検索</strong>.<br />
 言語処理学会 第32回年次大会.
-
     <br />
-        <i data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 優秀賞 (13/789件)</a>
+        <i data-award-venue="NLP 2026" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 優秀賞 (13/789件)</a>
 
 
     <br />
@@ -501,9 +508,8 @@ In
 (2026).<br />
 <strong>Attention Sink および Massive Activation の発生機序の分解</strong>.<br />
 言語処理学会 第32回年次大会.
-
     <br />
-        <i data-include-in-awards="false" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 若手奨励賞 (21/517件)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
+        <i data-award-venue="NLP 2026" data-include-in-awards="false" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 若手奨励賞 (21/517件)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
 
 
     <br />
@@ -548,9 +554,8 @@ In
 (2026).<br />
 <strong>注意機構における Attention Sink のバイアス項的解釈</strong>.<br />
 言語処理学会 第32回年次大会.
-
     <br />
-        <i data-include-in-awards="false" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 若手奨励賞 (21/517件)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
+        <i data-award-venue="NLP 2026" data-include-in-awards="false" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 若手奨励賞 (21/517件)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
 
 
     <br />
@@ -601,6 +606,7 @@ In
 In
 <i>Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL 2025)</i>.
 
+
     <br />
     <span class="link-row"><a href="https://aclanthology.org/2025.ijcnlp-short.36/" target="_blank" class="link-btn btn">
         
@@ -618,6 +624,7 @@ In
         
         arXiv
     </a></span>
+
 
     </li>
   </ul>
