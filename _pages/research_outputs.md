@@ -165,6 +165,11 @@ header:
       padding-left: 1.15rem;
     }
 
+    body.cv-page ol {
+      /* Keep both digits and the marker spacing inside the printable area. */
+      padding-left: 2.5rem;
+    }
+
     body.cv-page li {
       break-inside: auto;
       margin-bottom: 0.38rem;
@@ -308,6 +313,9 @@ header:
 
       // Read the award line, including annotations, up to the next line break.
       const award = document.createElement('strong');
+      if (icon.dataset.awardVenue) {
+        award.appendChild(document.createTextNode(icon.dataset.awardVenue + ' · '));
+      }
       let node = icon.nextSibling;
       while (node && node.nodeName !== 'BR' &&
              !(node.nodeType === 1 && node.classList.contains('fa-award'))) {

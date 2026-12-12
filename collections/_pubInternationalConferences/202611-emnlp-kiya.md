@@ -14,7 +14,11 @@ authors:
 year: 2026
 month: 11
 pages:
+presentation: "Poster"
 links:
+  - name: "ACL Anthology"
+    url: "https://aclanthology.org/2026.emnlp-main.1366/"
+    logo: "/assets/acl-logo.svg"
   - name: "arXiv"
     url: "https://arxiv.org/abs/2609.09085"
     logo: "/assets/arxiv-logomark-small.svg"

@@ -21,6 +21,9 @@ In
     , {{ publication.pages }}
 {%- endif -%}
 .
+{% if publication.presentation %}
+    <strong>({{ publication.presentation }})</strong>
+{% endif %}
 {% if publication.links %}
     <br>
     <span class="link-row">

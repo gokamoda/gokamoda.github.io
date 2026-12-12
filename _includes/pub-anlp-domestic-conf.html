@@ -26,11 +26,20 @@ Both flags are independent; omitted flags preserve the existing behavior.
     , pp. {{ publication.pages }}
 {%- endif -%}
 .
+{%- capture award_venue -%}
+    {%- if publication.proceedings_title contains 'YANS' -%}
+        YANS {{ publication.year }}
+    {%- elsif publication.proceedings_title contains '言語処理学会' -%}
+        NLP {{ publication.year }}
+    {%- else -%}
+        {{ publication.proceedings_title }} {{ publication.year }}
+    {%- endif -%}
+{%- endcapture -%}
 {% unless hideawards %}
     {% if publication.awards %}
         {%- for award in publication.awards -%}
         <br>
-        <i {% if award.include_in_awards == false %}data-include-in-awards="false" {% endif %}data-award-date="{{ award.year | default: publication.year }}-{{ award.month | default: publication.month | default: 0 | prepend: '0' | slice: -2, 2 }}" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="{{ award.url }}" target="_blank">{{ award.name}}</a>{% if award.first_author_recipient %} <small class="award-recipient">— 筆頭著者が受賞</small>{% endif %}{%- if forloop.last == false -%}, {% endif %}
+        <i data-award-venue="{{ award_venue | escape }}" {% if award.include_in_awards == false %}data-include-in-awards="false" {% endif %}data-award-date="{{ award.year | default: publication.year }}-{{ award.month | default: publication.month | default: 0 | prepend: '0' | slice: -2, 2 }}" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="{{ award.url }}" target="_blank">{{ award.name}}</a>{% if award.first_author_recipient %} <small class="award-recipient">— 筆頭著者が受賞</small>{% endif %}{%- if forloop.last == false -%}, {% endif %}
         {%- endfor -%}
     {% endif %}
 {% endunless %}
