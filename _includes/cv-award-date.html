@@ -1,0 +1,6 @@
+{%- if include.award.date -%}
+  {{- include.award.date -}}
+{%- else -%}
+  {{- include.award.year | default: include.owner.year | default: include.owner.end-year | default: include.owner.start-year -}}-
+  {{- include.award.month | default: include.owner.month | default: include.owner.end-month | default: include.owner.start-month | default: 0 | prepend: '0' | slice: -2, 2 -}}
+{%- endif -%}

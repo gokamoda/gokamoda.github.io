@@ -1,0 +1,331 @@
+{% assign cv_mode = page.cv_mode | default: "ja" %}
+
+
+<style>
+  .cv-language-switch {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 0.35em;
+    margin-left: auto;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .cv-language-switch a {
+    color: #707070;
+    text-decoration: none;
+  }
+
+  .cv-language-switch a[aria-current="page"] {
+    color: inherit;
+    font-weight: bold;
+  }
+
+  .cv-language-switch a:hover {
+    text-decoration: underline;
+  }
+
+  .cv-print-header {
+    display: none;
+  }
+
+  body.cv-page .link-row .link-btn + .link-btn {
+    margin-left: 0.25em;
+  }
+
+  .cv-toc {
+    border-bottom: 1px solid #d8dee4;
+    border-top: 1px solid #d8dee4;
+    margin: 0.25rem 0 0.5rem;
+    padding: 0.45rem 0;
+  }
+
+  .cv-toc__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .cv-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0.25rem 0 0.25rem;
+  }
+
+  .cv-export-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+
+  .cv-toc__list li {
+    margin: 0;
+  }
+
+  .cv-toc__list a {
+    font-size: 0.86rem;
+    text-decoration: none;
+  }
+
+  .cv-toc__list a:hover {
+    text-decoration: underline;
+  }
+
+  .cv-awards__context {
+    display: block;
+  }
+
+  .cv-award-source {
+    scroll-margin-top: 5rem;
+  }
+
+  .cv-award-source:target {
+    outline: 2px solid #5d9679;
+    outline-offset: 4px;
+  }
+
+  @page {
+    margin: 14mm 13mm;
+    size: A4;
+  }
+
+  @media print {
+    html {
+      font-size: 11px;
+    }
+
+    body.cv-page {
+      background: #fff !important;
+      color: #000 !important;
+      font-size: 1rem;
+      line-height: 1.32;
+    }
+
+    body.cv-page .page__hero,
+    body.cv-page .page__hero--overlay,
+    body.cv-page .page__hero-image,
+    body.cv-page .breadcrumbs,
+    body.cv-page .masthead,
+    body.cv-page .page__footer,
+    body.cv-page .no-print {
+      display: none !important;
+    }
+
+    body.cv-page #main,
+    body.cv-page .splash,
+    body.cv-page .page__content {
+      margin: 0;
+      max-width: none;
+      padding: 0;
+      width: 100%;
+    }
+
+    body.cv-page .cv-print-header {
+      border-bottom: 2px solid #59876f;
+      display: block;
+      margin: 0 0 0.75rem;
+      padding: 0 0 0.45rem;
+    }
+
+    body.cv-page .cv-print-header__title {
+      font-size: 1.75rem;
+      line-height: 1.1;
+      margin: 0 0 0.25rem;
+    }
+
+    body.cv-page .cv-print-header__meta {
+      color: #444;
+      font-size: 0.9rem;
+      line-height: 1.2;
+    }
+
+    body.cv-page h1,
+    body.cv-page h2,
+    body.cv-page h3,
+    body.cv-page h4,
+    body.cv-page h5,
+    body.cv-page h6 {
+      color: #000;
+      line-height: 1.2;
+      break-after: avoid;
+      break-inside: auto;
+      page-break-after: avoid;
+      page-break-inside: auto;
+    }
+
+    body.cv-page h1 {
+      font-size: 1.75rem;
+      margin: 0 0 0.75rem;
+    }
+
+    body.cv-page h2 {
+      border-bottom: 1px solid #d8dee4;
+      font-size: 1rem;
+      margin: 0.8rem 0 0.45rem;
+      padding-bottom: 0.15rem;
+    }
+
+    body.cv-page h3,
+    body.cv-page h4,
+    body.cv-page h5,
+    body.cv-page h6 {
+      font-size: 0.95rem;
+      margin: 0.65rem 0 0.35rem;
+    }
+
+    body.cv-page ul,
+    body.cv-page ol {
+      break-inside: auto;
+      margin-bottom: 0.65rem;
+      page-break-inside: auto;
+      padding-left: 1.15rem;
+    }
+
+    body.cv-page ol {
+      /* Keep both digits and the marker spacing inside the printable area. */
+      padding-left: 2.5rem;
+    }
+
+    body.cv-page li {
+      break-inside: avoid;
+      margin-bottom: 0.38rem;
+      page-break-inside: avoid;
+    }
+
+    body.cv-page a,
+    body.cv-page .link-row,
+    body.cv-page .link-btn {
+      break-inside: auto;
+      page-break-inside: auto;
+    }
+
+    body.cv-page.cv-export-pdf .link-row .link-btn {
+      border-color: darkgray;
+      border-radius: 5px;
+      border-style: solid;
+      border-width: 1px;
+      color: #000;
+      display: inline-block;
+      margin-bottom: 0.25em;
+      padding: 5px 10px;
+      text-decoration: none;
+    }
+
+    body.cv-page.cv-export-pdf .link-row .link-btn + .link-btn {
+      margin-left: 0.25em;
+    }
+
+    body.cv-page:not(.cv-export-pdf) .link-row {
+      align-items: stretch;
+      display: block;
+      margin-top: 0.5rem;
+      margin-left: 1rem;
+    }
+
+    body.cv-page:not(.cv-export-pdf) .link-row .link-btn {
+      background: transparent !important;
+      border: 0 !important;
+      border-radius: 0 !important;
+      color: #000;
+      display: block;
+      font-family: inherit;
+      font-size: inherit;
+      font-weight: inherit;
+      line-height: 1.05;
+      margin: 0;
+      padding: 0 !important;
+      text-align: left;
+      text-decoration: none;
+      white-space: normal;
+      margin-bottom: 0.3rem;
+    }
+
+    body.cv-page .link-row .link-btn img {
+      display: inline-block !important;
+      margin: 0 0.15em 0 0 !important;
+      vertical-align: middle;
+    }
+
+    body.cv-page .link-row .link-btn i {
+      display: inline-block !important;
+      flex: 0 0 auto;
+    }
+
+    body.cv-page:not(.cv-export-pdf) .link-row .link-btn[href]::after {
+      content: " (" attr(href) ")" !important;
+      font-size: 0.86em;
+      line-height: 1.15;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    body.cv-page.cv-export-pdf a[href]::after,
+    body.cv-page.cv-export-pdf a[href^='http://']::after,
+    body.cv-page.cv-export-pdf a[href^='https://']::after,
+    body.cv-page.cv-export-pdf a[href^='ftp://']::after,
+    body.cv-page.cv-export-pdf .link-row .link-btn[href]::after {
+      content: none !important;
+    }
+  }
+</style>
+
+<header class="cv-print-header" aria-hidden="true">
+  <h1 class="cv-print-header__title">Go Kamoda</h1>
+  <div class="cv-print-header__meta">
+    {{ site.author.email }}{% if site.url %} · {{ site.url }}{% endif %}
+  </div>
+</header>
+
+<div class="cv-actions no-print">
+  <div class="cv-export-actions">
+  <button class="btn btn--primary" type="button" onclick="printCv('pdf')">{% include cv-text.html text=site.data.cv_labels.terms.export_pdf mode=cv_mode %}</button>
+  <button class="btn btn--primary" type="button" onclick="printCv('paper')">{% include cv-text.html text=site.data.cv_labels.terms.print mode=cv_mode %}</button>
+  </div>
+  <nav class="cv-language-switch" aria-label="CV language">
+    <a href="{{ '/cv/' | relative_url }}" lang="ja" hreflang="ja" aria-label="日本語" data-cv-language="ja"{% if cv_mode == 'ja' %} aria-current="page"{% endif %}>JA</a>
+    <span aria-hidden="true">/</span>
+    <a href="{{ '/cv/en/' | relative_url }}" lang="en" hreflang="en" aria-label="English" data-cv-language="en"{% if cv_mode == 'en' %} aria-current="page"{% endif %}>EN</a>
+  </nav>
+</div>
+
+<nav class="cv-toc no-print" aria-label="CV sections">
+  <ul class="cv-toc__list">
+    <li><a href="#education">{% include cv-text.html text=site.data.cv_labels.sections.education mode=cv_mode %}</a></li>
+    <li><a href="#international-conferences">{% include cv-text.html text=site.data.cv_labels.sections.international-conferences mode=cv_mode %}</a></li>
+    <li><a href="#domestic-conferences">{% include cv-text.html text=site.data.cv_labels.sections.domestic-conferences mode=cv_mode %}</a></li>
+    <li><a href="#awards">{% include cv-text.html text=site.data.cv_labels.sections.awards mode=cv_mode %}</a></li>
+    {% if site.experiences.size > 0 %}
+    <li><a href="#experiences">{% include cv-text.html text=site.data.cv_labels.sections.experiences mode=cv_mode %}</a></li>
+    {% endif %}
+    {% if site.pubPreprint.size > 0 %}
+    <li><a href="#preprints">{% include cv-text.html text=site.data.cv_labels.sections.preprints mode=cv_mode %}</a></li>
+    {% endif %}
+  </ul>
+</nav>
+
+<script>
+  function printCv(mode) {
+    document.body.classList.remove('cv-export-pdf', 'cv-paper-print');
+    document.body.classList.add(mode === 'pdf' ? 'cv-export-pdf' : 'cv-paper-print');
+    window.print();
+  }
+
+  window.addEventListener('afterprint', function () {
+    document.body.classList.remove('cv-export-pdf', 'cv-paper-print');
+  });
+</script>
+
+<div id="cv-entries" markdown="1">
+{% include cv-content.html show_awards=true mode=cv_mode %}
+</div>
+
+<script>
+  (function () {
+    try { localStorage.setItem('cv-language', '{{ cv_mode }}'); } catch (error) {}
+  })();
+</script>

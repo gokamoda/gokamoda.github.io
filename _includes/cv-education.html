@@ -1,0 +1,15 @@
+<ul>
+{% for education in site.data.cv_education %}
+  <li id="{{ education.id }}">
+    <strong>{% include cv-text.html text=education.qualification mode=include.mode %}</strong>
+    [{{ education.period.start | replace: '-', '.' }} - {% if education.period.ongoing %}{% include cv-text.html text=site.data.cv_labels.terms.present mode=include.mode %}{% else %}{{ education.period.end | replace: '-', '.' }}{% endif %}]<br>
+    {% if include.mode == 'en' %}{% assign institution_url = education.institution.url.en | default: education.institution.url.ja %}{% else %}{% assign institution_url = education.institution.url.ja | default: education.institution.url.en %}{% endif %}
+    <a href="{{ institution_url }}">{% include cv-text.html text=education.institution.name mode=include.mode %}</a><br>
+    {% if education.laboratory %}<a href="{{ education.laboratory.url }}">{% include cv-text.html text=education.laboratory.name mode=include.mode %}</a><br>{% endif %}
+    {% include cv-text.html text=site.data.cv_labels.terms.supervisor mode=include.mode %}: {% for supervisor in education.supervisors %}{% if include.mode == 'en' %}{% include cv-text.html text=supervisor.position mode=include.mode %} {% include cv-text.html text=supervisor.name mode=include.mode %}{% else %}{% include cv-text.html text=supervisor.name mode=include.mode %} {% include cv-text.html text=supervisor.position mode=include.mode %}{% endif %}{% unless forloop.last %}{% if include.mode == 'en' %} &amp; {% else %}・{% endif %}{% endunless %}{% endfor %}
+    {% for award in education.awards %}<br>
+    {% include cv-award.html award=award mode=include.mode %}
+    {% endfor %}
+  </li>
+{% endfor %}
+</ul>

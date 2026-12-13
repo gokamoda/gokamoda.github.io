@@ -1,15 +1,14 @@
-## Education
-- <strong>Doctoral Student / 博士後期課程</strong> [2025.04 - ]<br> [Graduate Institute for Advanced Studies, SOKENDAI.](https://www.soken.ac.jp/en/) / [総合研究大学院大学](https://www.soken.ac.jp/)<br>[Yokoi Lab / 横井研究室](https://yokoi-lab.net/)<br>Supervisor: Assoc. Prof. Sho Yokoi<br>
-- <strong>Master of Information Science / 修士（情報科学）</strong> [2023.04 - 2025.03]<br>[Graduate School of Information Sciences, Tohoku University.](https://www.is.tohoku.ac.jp/en/) / [東北大学大学院情報科学研究科](https://www.is.tohoku.ac.jp/)<br>Supervisor: Prof. Jun Suzuki & Assoc. Prof. Keisuke Sakaguchi<br><i data-award-date="2025-03" class="fa-solid fa-award" style="color: #5d9679;"></i> [Dean Award / 研究科長賞](https://www.is.tohoku.ac.jp/jp/activity/award/detail---id-1593.html) (4/126)
-- <strong>Bachelor of Engineering / 学士（工学）</strong> [2020.04 - 2023.03]<br>[School of Engineering, Tohoku University.](https://www.eng.tohoku.ac.jp/english/) / [東北大学工学部](https://www.eng.tohoku.ac.jp/)<br>Supervisor: Prof. Kentaro Inui & Assoc. Prof. Keisuke Sakaguchi<br><i data-award-date="2023-03" class="fa-solid fa-award" style="color: #5d9679;"></i>Early Graduation / 早期卒業 (1/252)
+{% assign cv_mode = include.mode | default: 'ja' %}
+<h2 id="education">{% include cv-text.html text=site.data.cv_labels.sections.education mode=cv_mode %}</h2>
+{% include cv-education.html mode=cv_mode %}
 
-## International Conferences
+<h2 id="international-conferences">{% include cv-text.html text=site.data.cv_labels.sections.international-conferences mode=cv_mode %}</h2>
 
 <div>
   <ol reversed>
     {% for publication in site.pubInternationalConferences reversed %}
-    <li>
-        {% include pub-international-conf.html  %}
+    <li id="{% include cv-entry-id.html entry=publication %}" class="cv-award-source">
+        {% include pub-international-conf.html publication=publication mode=cv_mode %}
       </li>
     {% endfor %}
 
@@ -20,13 +19,13 @@
 
 
 
-## Domestic Conferences
+<h2 id="domestic-conferences">{% include cv-text.html text=site.data.cv_labels.sections.domestic-conferences mode=cv_mode %}</h2>
 
 <div>
   <ol reversed>
     {% for publication in site.pubDomesticConferences reversed %}
-    <li>
-        {% include pub-anlp-domestic-conf.html  %}
+    <li id="{% include cv-entry-id.html entry=publication %}" class="cv-award-source">
+        {% include pub-anlp-domestic-conf.html publication=publication mode=cv_mode %}
       </li>
     {% endfor %}
 
@@ -35,19 +34,30 @@
 </div>
 
 {% if include.show_awards %}
-## Awards
-<div>
-  <ol reversed id="cv-awards-list"></ol>
-</div>
+<h2 id="awards">{% include cv-text.html text=site.data.cv_labels.sections.awards mode=cv_mode %}</h2>
+{% include cv-awards.html mode=cv_mode %}
 {% endif %}
 
 {% if site.experiences.size > 0 %}
-## Experiences
+<h2 id="experiences">{% include cv-text.html text=site.data.cv_labels.sections.experiences mode=cv_mode %}</h2>
+{% comment %}Ongoing first, then latest end date; ties use latest start date.{% endcomment %}
+{%- capture experience_sort_keys -%}
+  {%- for experience in site.experiences -%}
+    {{- experience.end-year | default: 9999 -}}
+    {{- experience.end-month | default: 12 | prepend: '0' | slice: -2, 2 -}}-
+    {{- experience.start-year -}}
+    {{- experience.start-month | prepend: '0' | slice: -2, 2 -}}|
+    {{- experience.path -}}{%- unless forloop.last -%},{%- endunless -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{% assign sorted_experience_keys = experience_sort_keys | split: ',' | sort | reverse %}
 <div>
   <ul>
-    {% for experience in site.experiences reversed %}
-    <li>
-        {% include experiences.html  %}
+    {% for key in sorted_experience_keys %}
+    {% assign experience_path = key | split: '|' | last %}
+    {% assign experience = site.experiences | where: 'path', experience_path | first %}
+    <li id="{% include cv-entry-id.html entry=experience %}" class="cv-award-source">
+        {% include experiences.html experience=experience mode=cv_mode %}
       </li>
     {% endfor %}
 
@@ -56,12 +66,12 @@
 {% endif %}
 
 {% if site.pubPreprint.size > 0 %}
-## Preprints
+<h2 id="preprints">{% include cv-text.html text=site.data.cv_labels.sections.preprints mode=cv_mode %}</h2>
 <div>
   <ul>
     {% for publication in site.pubPreprint reversed %}
-    <li>
-        {% include pub-international-conf.html  %}
+    <li id="{% include cv-entry-id.html entry=publication %}" class="cv-award-source">
+        {% include pub-international-conf.html publication=publication mode=cv_mode %}
       </li>
     {% endfor %}
 

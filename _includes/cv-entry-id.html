@@ -1,0 +1,5 @@
+{%- if include.entry.path -%}
+  {{- include.entry.path | split: '/' | last | remove: '.md' | prepend: 'cv-' -}}
+{%- else -%}
+  {{- include.entry.id -}}
+{%- endif -%}

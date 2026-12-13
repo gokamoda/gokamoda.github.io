@@ -1,0 +1,10 @@
+{%- assign text = include.text -%}
+{%- if text.en or text.ja -%}
+  {%- if include.mode == 'en' -%}
+    {{- text.en | default: text.ja -}}
+  {%- else -%}
+    {{- text.ja | default: text.en -}}
+  {%- endif -%}
+{%- else -%}
+  {{- text -}}
+{%- endif -%}

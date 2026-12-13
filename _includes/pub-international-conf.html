@@ -24,18 +24,5 @@ In
 {% if publication.presentation %}
     <strong>({{ publication.presentation }})</strong>
 {% endif %}
-{% if publication.links %}
-    <br>
-    <span class="link-row">
-    {%- for link in publication.links -%}
-    <a href="{{ link.url }}" target="_blank" class="link-btn btn">
-        {% if link.icon %}
-        <i class="{{ link.icon }}" style="margin-right: 0.15em;"></i>
-        {% elsif link.logo %}
-        <img src="{{ link.logo }}" alt="{{ link.name }} logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;">
-        {% endif %}
-        {{ link.name}}
-    </a>
-    {%- endfor -%}
-    </span>
-{% endif %}
+{% if publication.links %}<br>{% endif %}
+{% include cv-links.html links=publication.links mode=include.mode %}

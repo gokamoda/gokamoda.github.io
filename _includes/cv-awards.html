@@ -1,0 +1,28 @@
+{% assign award_owners = site.data.cv_education | concat: site.pubInternationalConferences | concat: site.pubDomesticConferences | concat: site.experiences | concat: site.pubPreprint %}
+{%- capture award_sort_keys -%}
+  {%- for owner in award_owners -%}
+    {%- assign owner_index = forloop.index0 -%}
+    {%- for owner_award in owner.awards -%}
+      {%- unless owner_award.include_in_awards == false -%}
+        {% include cv-award-date.html award=owner_award owner=owner %}|{{ owner_index }}|{{ forloop.index0 }},
+      {%- endunless -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{% assign sorted_awards = award_sort_keys | split: ',' | sort | reverse %}
+<div>
+  <ol reversed id="cv-awards-list">
+    {% for award_key in sorted_awards %}
+      {% assign award_parts = award_key | split: '|' %}
+      {% assign owner_index = award_parts[1] | plus: 0 %}
+      {% assign award_index = award_parts[2] | plus: 0 %}
+      {% assign award_owner = award_owners[owner_index] %}
+      {% assign overview_award = award_owner.awards[award_index] %}
+      {% capture source_id %}{% include cv-entry-id.html entry=award_owner %}{% endcapture %}
+      <li data-award-date="{{ award_parts[0] }}">
+        <strong>{% if award_owner.venue_label %}{{ award_owner.venue_label }} · {% endif %}{% include cv-award.html award=overview_award mode=include.mode %}</strong>
+        <a class="cv-awards__context" href="#{{ source_id }}">{% assign context_title = award_owner.qualification | default: award_owner.title %}{% include cv-text.html text=context_title mode=include.mode %}</a>
+      </li>
+    {% endfor %}
+  </ol>
+</div>

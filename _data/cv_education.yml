@@ -1,0 +1,101 @@
+- id: sokendai-doctoral
+  qualification:
+    en: Doctoral Student
+    ja: 博士後期課程
+  period:
+    start: "2025-04"
+    ongoing: true
+  institution:
+    name:
+      en: Graduate Institute for Advanced Studies, SOKENDAI.
+      ja: 総合研究大学院大学
+    url:
+      en: https://www.soken.ac.jp/en/
+      ja: https://www.soken.ac.jp/
+  laboratory:
+    name:
+      en: Yokoi Lab
+      ja: 横井研究室
+    url: https://yokoi-lab.net/
+  supervisors:
+    - name:
+        en: Sho Yokoi
+        ja: 横井祥
+      position:
+        en: Assoc. Prof.
+        ja: 准教授
+
+- id: tohoku-master
+  qualification:
+    en: Master of Information Science
+    ja: 修士（情報科学）
+  period:
+    start: "2023-04"
+    end: "2025-03"
+  institution:
+    name:
+      en: Graduate School of Information Sciences, Tohoku University.
+      ja: 東北大学大学院情報科学研究科
+    url:
+      en: https://www.is.tohoku.ac.jp/en/
+      ja: https://www.is.tohoku.ac.jp/
+  supervisors:
+    - name:
+        en: Jun Suzuki
+        ja: 鈴木潤
+      position:
+        en: Prof.
+        ja: 教授
+    - name:
+        en: Keisuke Sakaguchi
+        ja: 坂口慶祐
+      position:
+        en: Assoc. Prof.
+        ja: 准教授
+  awards:
+    - id: tohoku-dean-award-2025
+      name:
+        en: Dean Award
+        ja: 研究科長賞
+      date: "2025-03"
+      url: https://www.is.tohoku.ac.jp/jp/activity/award/detail---id-1593.html
+      selection:
+        recipients: 4
+        candidates: 126
+
+- id: tohoku-bachelor
+  qualification:
+    en: Bachelor of Engineering
+    ja: 学士（工学）
+  period:
+    start: "2020-04"
+    end: "2023-03"
+  institution:
+    name:
+      en: School of Engineering, Tohoku University.
+      ja: 東北大学工学部
+    url:
+      en: https://www.eng.tohoku.ac.jp/english/
+      ja: https://www.eng.tohoku.ac.jp/
+  supervisors:
+    - name:
+        en: Kentaro Inui
+        ja: 乾健太郎
+      position:
+        en: Prof.
+        ja: 教授
+    - name:
+        en: Keisuke Sakaguchi
+        ja: 坂口慶祐
+      position:
+        en: Assoc. Prof.
+        ja: 准教授
+  awards:
+    - id: tohoku-early-graduation-2023
+      name:
+        en: Early Graduation
+        ja: 早期卒業
+      date: "2023-03"
+      selection:
+        recipients: 1
+        candidates: 252

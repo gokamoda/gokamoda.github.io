@@ -1,0 +1,35 @@
+sections:
+  education:
+    en: Education
+    ja: 学歴
+  international-conferences:
+    en: International Conferences
+    ja: 国際会議
+  domestic-conferences:
+    en: Domestic Conferences
+    ja: 国内会議
+  awards:
+    en: Awards
+    ja: 受賞
+  experiences:
+    en: Experiences
+    ja: 経歴・活動
+  preprints:
+    en: Preprints
+    ja: プレプリント
+terms:
+  present:
+    en: Present
+    ja: 現在
+  supervisor:
+    en: Supervisor
+    ja: 指導教員
+  export_pdf:
+    en: Export as PDF
+    ja: PDF出力
+  print:
+    en: Print
+    ja: 印刷
+  first_author_recipient:
+    en: Awarded to the first author
+    ja: 筆頭著者が受賞

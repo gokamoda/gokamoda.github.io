@@ -1,33 +1,24 @@
 
 {%- assign experience = include.experience -%}
 
-<strong>{{ experience.title }}</strong>
+<strong>{% include cv-text.html text=experience.title mode=include.mode %}</strong>
+{% if experience.period %}
+[{% include cv-text.html text=experience.period mode=include.mode %}]<br>
+{% else %}
 [{{experience.start-year}}.{{experience.start-month | prepend: '0' | slice: -2, 2 }}
 {% if experience.end-year %}
 - {{experience.end-year}}.{{experience.end-month | prepend: '0' | slice: -2, 2 }}
 {%- else -%}
-- Present
+- {% include cv-text.html text=site.data.cv_labels.terms.present mode=include.mode %}
 {%- endif -%}
 ]<br>
+{% endif %}
 {% if experience.description %}
-{{ experience.description }}<br>
+{% include cv-text.html text=experience.description mode=include.mode %}<br>
 {% endif %}
 {% if experience.awards %}
     {%- for award in experience.awards -%}
-    <i {% if award.include_in_awards == false %}data-include-in-awards="false" {% endif %}data-award-date="{{ award.year | default: experience.end-year | default: experience.start-year }}-{{ award.month | default: experience.end-month | default: experience.start-month | default: 0 | prepend: '0' | slice: -2, 2 }}" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="{{ award.url }}" target="_blank">{{ award.name}}</a>{% if award.first_author_recipient %} <small class="award-recipient">— 筆頭著者が受賞</small>{% endif %}{% if forloop.last == false %}, {% endif %}
+    {% include cv-award.html award=award mode=include.mode %}
     {%- endfor -%}<br>
 {% endif %}
-{% if experience.links %}
-    <span class="link-row">
-    {%- for link in experience.links -%}
-    <a href="{{ link.url }}" target="_blank" class="link-btn btn">
-        {% if link.icon %}
-        <i class="{{ link.icon }}" style="margin-right: 0.15em;"></i>
-        {% elsif link.logo %}
-        <img src="{{ link.logo }}" alt="{{ link.name }} logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;">
-        {% endif %}
-        {{ link.name}}
-    </a>
-    {%- endfor -%}
-    </span>
-{% endif %}
+{% include cv-links.html links=experience.links mode=include.mode %}

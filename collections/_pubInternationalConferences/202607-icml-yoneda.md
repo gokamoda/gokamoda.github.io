@@ -13,7 +13,9 @@ year: 2026
 month: 7
 pages:
 links:
-  - name: "Project Page"
+  - name:
+      en: "Project Page"
+      ja: "プロジェクトページ"
     url: "https://softmatcha.github.io/v2/"
     logo: "/assets/softmatcha-logo.png"
   - name: "arXiv"

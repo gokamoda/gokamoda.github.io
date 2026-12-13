@@ -11,3 +11,22 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&family=Noto+Emoji:wght@300..700&display=swap" rel="stylesheet">
 <!-- end custom head snippets -->
+
+{% if page.cv_mode %}
+<link rel="alternate" hreflang="ja" href="{{ '/cv/' | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ '/cv/en/' | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ '/cv/' | absolute_url }}">
+{% endif %}
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    try {
+      if (localStorage.getItem('cv-language') === 'en') {
+        document.querySelectorAll('#site-nav a').forEach(function (link) {
+          if (link.getAttribute('href') === {{ '/cv/' | relative_url | jsonify }}) {
+            link.href = {{ '/cv/en/' | relative_url | jsonify }};
+          }
+        });
+      }
+    } catch (error) {}
+  });
+</script>

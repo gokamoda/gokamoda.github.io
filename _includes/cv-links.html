@@ -1,0 +1,12 @@
+{% if include.links %}
+<span class="link-row">
+{%- for link in include.links -%}
+  {%- capture link_label -%}{% include cv-text.html text=link.name mode=include.mode %}{%- endcapture -%}
+  <a href="{{ link.url }}" target="_blank" class="link-btn btn">
+    {% if link.icon %}<i class="{{ link.icon }}" style="margin-right: 0.15em;"></i>
+    {% elsif link.logo %}<img src="{{ link.logo }}" alt="{{ link_label | escape }} logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;">
+    {% endif %}{{ link_label }}
+  </a>
+{%- endfor -%}
+</span>
+{% endif %}
