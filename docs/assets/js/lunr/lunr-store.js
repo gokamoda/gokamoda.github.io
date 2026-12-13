@@ -1,17 +1,23 @@
 var store = [{
-        "title": "Infratop (DMM WebCamp)",
+        "title": {"en":"Infratop (DMM WebCamp)","ja":"Infratop (DMM WebCamp)"},
         "excerpt":" ","categories": [],
         "tags": [],
         "url": "/202103-infratop",
         "teaser": null
       },{
-        "title": "AI王 Committee Member",
+        "title": {"en":"Research Presentation Advisor — Gunma Prefectural Chuo Secondary School","ja":"群馬県立中央中等教育学校 研究発表への指導・助言"},
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/202302-chuo-research-guidance",
+        "teaser": null
+      },{
+        "title": {"en":"AI王 Committee Member","ja":"AI王 運営委員"},
         "excerpt":" ","categories": [],
         "tags": [],
         "url": "/202305-aio",
         "teaser": null
       },{
-        "title": "NS Solutions R&D Internship",
+        "title": {"en":"NS Solutions R&D Internship","ja":"日鉄ソリューションズ 研究開発インターン"},
         "excerpt":" ","categories": [],
         "tags": [],
         "url": "/202309-nssol",
@@ -23,52 +29,70 @@ var store = [{
         "url": "/202310-akatsuki-sica",
         "teaser": null
       },{
-        "title": "Hakuhodo DY Holdings Inc. Joint Research",
+        "title": {"en":"Hakuhodo DY Holdings Inc. Joint Research","ja":"博報堂ＤＹホールディングス 共同研究"},
         "excerpt":" ","categories": [],
         "tags": [],
         "url": "/202310-hakuhodo",
         "teaser": null
       },{
-        "title": "Visiting Student at NLP Department, MBZUAI",
+        "title": {"en":"Tohoku University Teaching Assistant — Laboratory C","ja":"東北大学 ティーチングアシスタント — 学生実験C"},
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/202310-tu-ta-experiment-c",
+        "teaser": null
+      },{
+        "title": {"en":"Visiting Student at NLP Department, MBZUAI","ja":"MBZUAI 自然言語処理部門 訪問学生"},
         "excerpt":" ","categories": [],
         "tags": [],
         "url": "/202402-mbzuai",
         "teaser": null
       },{
-        "title": "Tohoku University GP-DS Research Assistant",
+        "title": {"en":"Tohoku University GP-DS Research Assistant","ja":"東北大学 GP-DS リサーチ・アシスタント"},
         "excerpt":" ","categories": [],
         "tags": [],
         "url": "/202404-tu-gpds",
         "teaser": null
       },{
-        "title": "NINJAL Part-time Researcher",
+        "title": {"en":"Tohoku University Teaching Assistant — Web Computing","ja":"東北大学 ティーチングアシスタント — ウェブコンピューティング"},
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/202404-tu-ta-web-computing",
+        "teaser": null
+      },{
+        "title": {"en":"NINJAL Part-time Researcher","ja":"国立国語研究所 非常勤研究員"},
         "excerpt":" ","categories": [],
         "tags": [],
         "url": "/202504-ninjal-part-time-researcher",
         "teaser": null
       },{
-        "title": "SOKENDAI Special Researcher Program",
+        "title": {"en":"SOKENDAI Special Researcher Program","ja":"総合研究大学院大学 特別研究員事業"},
         "excerpt":" ","categories": [],
         "tags": [],
         "url": "/202504-sokenda-srp",
         "teaser": null
       },{
-        "title": "ACL Rolling Review (ARR) Reviewer",
+        "title": {"en":"ACL Rolling Review (ARR) Reviewer","ja":"ACL Rolling Review (ARR) 査読者"},
         "excerpt":" ","categories": [],
         "tags": [],
         "url": "/202505-arr-reviewer",
         "teaser": null
       },{
-        "title": "LLM-JP ファインチューニングコンペ (Team dentaku)",
+        "title": {"en":"LLM-JP Tuning Competition (Team dentaku)","ja":"LLM-JP ファインチューニングコンペ (Team dentaku)"},
         "excerpt":" ","categories": [],
         "tags": [],
         "url": "/202603-ft-llm",
         "teaser": null
       },{
-        "title": "NLP若手の会 (YANS) Committee Member",
+        "title": {"en":"YANS Committee Member","ja":"NLP若手の会 (YANS) 実行委員"},
         "excerpt":" ","categories": [],
         "tags": [],
         "url": "/202603-yans",
+        "teaser": null
+      },{
+        "title": {"en":"SB Intuitions Corp. Internship","ja":"SB Intuitions株式会社 インターン"},
+        "excerpt":" ","categories": [],
+        "tags": [],
+        "url": "/202611-sbint",
         "teaser": null
       },{
         "title": "HHKB配列分割キーボード",
@@ -174,13 +198,13 @@ var store = [{
         "teaser": null
       },{
         "title": "🎤 Presentations at NLP 2025",
-        "excerpt":"言語処理学会 第31回年次大会 (NLP 2025) にて、以下の6件の発表があります。 出口祥之, 鴨田豪, 松下祐介, 田口智大, 末永幸平, 和賀正樹, 横井祥 (2025). SoftMatcha: 大規模コーパス検索のための柔らかくも高速なパターンマッチャー. 言語処理学会 第31回年次大会, pp. 3310-3315. 予稿 鴨田豪, Benjamin Heinzerling, 稲葉達郎, 工藤慧音, 坂口慶祐, 乾健太郎 (2025). 言語モデルのパラメータから探るDetokenizationメカニズム. 言語処理学会 第31回年次大会, pp. 634-639. 予稿 小林春斗, 原知正, 鴨田豪, 横井祥 (2025). 層の冗長性と層同士の独立性に基づく言語モデルの層交換の成否の特徴づけ. 言語処理学会 第31回年次大会, pp. 1751-1756. 予稿 工藤慧音, 鴨田豪, 塩野大輝, 鈴木潤 (2025)....","categories": ["News"],
+        "excerpt":"言語処理学会 第31回年次大会 (NLP 2025) にて、以下の6件の発表があります。                      -&gt; Publications  ","categories": ["News"],
         "tags": [],
         "url": "/news/nlp-presentation/",
         "teaser": null
       },{
         "title": "👑 2 papers received awards at NLP 2025",
-        "excerpt":"言語処理学会 第31回年次大会 (NLP 2025) にて、以下の2件の論文がそれぞれ「若手奨励賞」「日本経済新聞社 CDIO室賞」を受賞しました。                                小林春斗,           原知正,                鴨田豪,           横井祥  (2025).  層の冗長性と層同士の独立性に基づく言語モデルの層交換の成否の特徴づけ.  言語処理学会 第31回年次大会, pp. 1751-1756.                若手奨励賞 (20/487) — 筆頭著者が受賞                                                 予稿                                     佐々木睦史,           高橋良允,                鴨田豪,           Benjamin Heinzerling,           坂口慶祐,           乾健太郎  (2025).  LM は日本の時系列構造をどうエンコードするか.  言語処理学会 第31回年次大会, pp. 2642-2647.                日本経済新聞社 CDIO室賞                                                 予稿                 -&gt; Publications  ","categories": ["News"],
+        "excerpt":"言語処理学会 第31回年次大会 (NLP 2025) にて、以下の2件の論文がそれぞれ「若手奨励賞」「日本経済新聞社 CDIO室賞」を受賞しました。                                小林春斗,           原知正,                鴨田豪,           横井祥  (2025).  層の冗長性と層同士の独立性に基づく言語モデルの層交換の成否の特徴づけ.  言語処理学会 第31回年次大会, pp. 1751-1756.                 若手奨励賞 (20/487) — 筆頭著者が受賞                予稿                                     佐々木睦史,           高橋良允,                鴨田豪,           Benjamin Heinzerling,           坂口慶祐,           乾健太郎  (2025).  LM は日本の時系列構造をどうエンコードするか.  言語処理学会 第31回年次大会, pp. 2642-2647.                 日本経済新聞社 CDIO室賞                予稿                 -&gt; Publications  ","categories": ["News"],
         "tags": [],
         "url": "/news/nlp-awards/",
         "teaser": null
@@ -210,7 +234,7 @@ var store = [{
         "teaser": null
       },{
         "title": "🎤 Presentation at YANS 2025",
-        "excerpt":"YANS 2025 にて以下の発表があります。                                     鴨田豪,           熊谷雄介,           松井孝太,           横井祥  (2025).  密度比の直接推定に基づく言語モデルの出力較正.  第20回言語処理若手シンポジウム (YANS).                  -&gt; Publications  ","categories": ["Blog"],
+        "excerpt":"YANS 2025 にて以下の発表があります。                                     鴨田豪,           熊谷雄介,           松井孝太,           横井祥  (2025).  密度比の直接推定に基づく言語モデルの出力較正.  第20回言語処理若手シンポジウム (YANS).                      -&gt; Publications  ","categories": ["Blog"],
         "tags": [],
         "url": "/blog/yans2025-presentation/",
         "teaser": null
@@ -222,13 +246,13 @@ var store = [{
         "teaser": null
       },{
         "title": "🎤 Presentation at NLP 2026",
-        "excerpt":"NLP 2026 にて以下の発表があります。 [Update 2026/03/02]: 全て口頭発表に選出されました！ 米田優峻, 鴨田豪, 松下祐介, 末永幸平, 秋葉拓哉, 和賀正樹, 横井祥 (2026). SoftMatcha 2: 1兆語規模コーパスの超高速かつ柔らかい検索. 言語処理学会 第32回年次大会. 言語処理学会第32回年次大会 優秀賞 (13/789件) Project Page NLP 2026 プログラム 木谷頼斗, 大橋諭貴, 佐藤宏亮, 鴨田豪, 高橋良允, 山本悠士, 塩野大輝, 坂口慶祐, 小林悟郎 (2026). Attention Sink および Massive Activation の発生機序の分解. 言語処理学会 第32回年次大会. 言語処理学会第32回年次大会 若手奨励賞 (21/517件) — 筆頭著者が受賞...","categories": ["News"],
+        "excerpt":"NLP 2026 にて以下の発表があります。 [Update 2026/03/02]: 全て口頭発表に選出されました！ 米田優峻, 鴨田豪, 松下祐介, 末永幸平, 秋葉拓哉, 和賀正樹, 横井祥 (2026). SoftMatcha 2: 1兆語規模コーパスの超高速かつ柔らかい検索. 言語処理学会 第32回年次大会. 言語処理学会第32回年次大会 優秀賞 (13/789) プロジェクトページ NLP 2026 木谷頼斗, 大橋諭貴, 佐藤宏亮, 鴨田豪, 高橋良允, 山本悠士, 塩野大輝, 坂口慶祐, 小林悟郎 (2026). Attention Sink および Massive Activation の発生機序の分解. 言語処理学会 第32回年次大会. 言語処理学会第32回年次大会 若手奨励賞 (21/517) — 筆頭著者が受賞 NLP 2026...","categories": ["News"],
         "tags": [],
         "url": "/news/nlp2026-presentation/",
         "teaser": null
       },{
         "title": "👑 3 papers received awards at NLP 2026",
-        "excerpt":"2026年3月9日から13日にかけて宇都宮（栃木）で開催された 言語処理学会第32回年次大会 (NLP 2026) にて、以下の研究で3件の受賞がありました。 3件の発表のうち、以下の賞を受賞しました。 優秀賞 米田優峻, 鴨田豪, 松下祐介, 末永幸平, 秋葉拓哉, 和賀正樹, 横井祥 (2026). SoftMatcha 2: 1兆語規模コーパスの超高速かつ柔らかい検索. 言語処理学会 第32回年次大会. 言語処理学会第32回年次大会 優秀賞 (13/789件) Project Page NLP 2026 プログラム 若手奨励賞 賞は第一著者に与えられる． 木谷頼斗, 大橋諭貴, 佐藤宏亮, 鴨田豪, 高橋良允, 山本悠士, 塩野大輝, 坂口慶祐, 小林悟郎 (2026). Attention Sink および Massive Activation の発生機序の分解. 言語処理学会 第32回年次大会. 言語処理学会第32回年次大会 若手奨励賞...","categories": ["News"],
+        "excerpt":"2026年3月9日から13日にかけて宇都宮（栃木）で開催された 言語処理学会第32回年次大会 (NLP 2026) にて、以下の研究で3件の受賞がありました。   3件の発表のうち、以下の賞を受賞しました。   優秀賞                                                                                               若手奨励賞  賞は第一著者に与えられる．                                                                                               -&gt; Publications  ","categories": ["News"],
         "tags": [],
         "url": "/news/nlp2026-awards/",
         "teaser": null
@@ -240,19 +264,19 @@ var store = [{
         "teaser": null
       },{
         "title": "✅ Paper accepted to the ICML 2026",
-        "excerpt":"We are pleased to announce that our paper has been accepted to ICML 2026. Masataka Yoneda, Yusuke Matsushita, Go Kamoda, Kohei Suenaga, Takuya Akiba, Masaki Waga, &amp; Sho Yokoi (2026). SoftMatcha 2: A Fast and Soft Pattern Matcher for Trillion-Scale Corpora. In Forty-third International Conference on Machine Learning. Project Page...","categories": ["News"],
+        "excerpt":"We are pleased to announce that our paper has been accepted to ICML 2026. Masataka Yoneda, Yusuke Matsushita, Go Kamoda, Kohei Suenaga, Takuya Akiba, Masaki Waga, &amp; Sho Yokoi (2026). SoftMatcha 2: A Fast and Soft Pattern Matcher for Trillion-Scale Corpora. In Forty-third International Conference on Machine Learning. プロジェクトページ arXiv...","categories": ["News"],
         "tags": [],
         "url": "/news/icml2026-accept/",
         "teaser": null
       },{
         "title": "🎤 Presentation at YANS 2026",
-        "excerpt":"YANS 2026 にて以下の発表があります。                                     鴨田豪,           窪田悠介,           横井祥  (2026).  大規模言語モデルにおける文内Attentionメカニズムの分析.  第21回言語処理若手シンポジウム (YANS).                              YANS 2026 プログラム                 発表番号: S4-P33（ポスターセッション4）   -&gt; Publications  ","categories": ["News"],
+        "excerpt":"YANS 2026 にて以下の発表があります。                                     鴨田豪,           窪田悠介,           横井祥  (2026).  大規模言語モデルにおける文内Attentionメカニズムの分析.  第21回言語処理若手シンポジウム (YANS).          YANS 2026                 発表番号: S4-P33（ポスターセッション4）   -&gt; Publications  ","categories": ["News"],
         "tags": [],
         "url": "/news/yans2026-presentation/",
         "teaser": null
       },{
         "title": "👑 Award at YANS 2026",
-        "excerpt":"YANS 2026 にて、以下の発表が奨励賞（22/231件）を受賞しました。                                     鴨田豪,           窪田悠介,           横井祥  (2026).  大規模言語モデルにおける文内Attentionメカニズムの分析.  第21回言語処理若手シンポジウム (YANS).                奨励賞 (22/231)                               YANS 2026 プログラム                 -&gt; Publications  ","categories": ["News"],
+        "excerpt":"YANS 2026 にて、以下の発表が奨励賞（22/231件）を受賞しました。                                     鴨田豪,           窪田悠介,           横井祥  (2026).  大規模言語モデルにおける文内Attentionメカニズムの分析.  第21回言語処理若手シンポジウム (YANS).                 奨励賞 (22/231)           YANS 2026                 -&gt; Publications  ","categories": ["News"],
         "tags": [],
         "url": "/news/yans2026-award/",
         "teaser": null
@@ -449,11 +473,14 @@ var store = [{
         "url": "/202703-eacl-sasaki",
         "teaser": null
       },,{
+    "title": "Publications & Activities",
+    "excerpt":"Go Kamoda gokamoda@gmail.com · https://gokamoda.github.io Export as PDF Print JA / EN Education International Conferences Domestic Conferences Awards Experiences Education Doctoral Student [2025.04 - Present] Graduate Institute for Advanced Studies, SOKENDAI. Yokoi Lab Supervisor: Assoc. Prof. Sho Yokoi Master of Information Science [2023.04 - 2025.03] Graduate School of Information Sciences,...","url": "https://gokamoda.github.io/cv/en/"
+  },{
     "title": "Notes",
     "excerpt":"","url": "https://gokamoda.github.io/notes/"
   },{
-    "title": "Publications & Activities",
-    "excerpt":"     Go Kamoda         {{ site.author.email }}{% if site.url %} · {{ site.url }}{% endif %}         Export as PDF   Print            Education     International Conferences     Domestic Conferences     Awards     {% if site.experiences.size > 0 %}     Experiences     {% endif %}     {% if site.pubPreprint.size > 0 %}     Preprints     {% endif %}         {% include cv-content.html show_awards=true %}    ","url": "https://gokamoda.github.io/cv/"
+    "title": "研究業績・活動",
+    "excerpt":"{% include cv-page.html %} ","url": "https://gokamoda.github.io/cv/"
   },{
     "title": "",
     "excerpt":"","url": "https://gokamoda.github.io/index.html"

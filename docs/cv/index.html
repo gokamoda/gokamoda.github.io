@@ -6,11 +6,11 @@
   https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
 -->
 
-<html lang="en-US" class="no-js">
+<html lang="ja-JP" class="no-js">
   <head>
     <meta charset="utf-8">
 
-<!-- begin _includes/seo.html --><title>Publications &amp; Activities - Go Kamoda</title>
+<!-- begin _includes/seo.html --><title>研究業績・活動 - Go Kamoda</title>
 <meta name="description" content="This is Go Kamoda’s profile page. He is a Ph.D. Student of SOKENDAI at NINJAL, researching computational linguistics and natural language processing. Checkout for his publications, posts, and more.">
 
 
@@ -21,7 +21,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Go Kamoda">
-<meta property="og:title" content="Publications &amp; Activities">
+<meta property="og:title" content="研究業績・活動">
 <meta property="og:url" content="https://gokamoda.github.io/cv/">
 
 
@@ -88,6 +88,25 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&family=Noto+Emoji:wght@300..700&display=swap" rel="stylesheet">
 <!-- end custom head snippets -->
 
+
+<link rel="alternate" hreflang="ja" href="https://gokamoda.github.io/cv/">
+<link rel="alternate" hreflang="en" href="https://gokamoda.github.io/cv/en/">
+<link rel="alternate" hreflang="x-default" href="https://gokamoda.github.io/cv/">
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    try {
+      if (localStorage.getItem('cv-language') === 'en') {
+        document.querySelectorAll('#site-nav a').forEach(function (link) {
+          if (link.getAttribute('href') === "/cv/") {
+            link.href = "/cv/en/";
+          }
+        });
+      }
+    } catch (error) {}
+  });
+</script>
+
   </head>
 
   <body class="layout--splash cv-page" dir="ltr">
@@ -151,7 +170,7 @@
     <div class="wrapper">
       <h1 id="page-title" class="page__title" itemprop="headline">
         
-          Publications &amp; Activities
+          研究業績・活動
 
         
       </h1>
@@ -168,13 +187,38 @@
 
 
 <div id="main" role="main">
-  <article class="splash" itemscope itemtype="https://schema.org/CreativeWork">
-    <meta itemprop="headline" content="Publications &amp; Activities">
+  <article class="splash" itemscope itemtype="https://schema.org/CreativeWork" lang="ja_JP">
+    <meta itemprop="headline" content="研究業績・活動">
     <meta itemprop="description" content="">
     
     
     <section class="page__content" itemprop="text">
-      <style>
+      
+<style>
+  .cv-language-switch {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 0.35em;
+    margin-left: auto;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .cv-language-switch a {
+    color: #707070;
+    text-decoration: none;
+  }
+
+  .cv-language-switch a[aria-current="page"] {
+    color: inherit;
+    font-weight: bold;
+  }
+
+  .cv-language-switch a:hover {
+    text-decoration: underline;
+  }
+
   .cv-print-header {
     display: none;
   }
@@ -200,9 +244,16 @@
   }
 
   .cv-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
     margin: 0.25rem 0 0.25rem;
-    text-align: left;
-    margin-bottom: 0rem !important;
+  }
+
+  .cv-export-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
   }
 
   .cv-toc__list li {
@@ -294,9 +345,9 @@
     body.cv-page h6 {
       color: #000;
       line-height: 1.2;
-      break-after: auto;
+      break-after: avoid;
       break-inside: auto;
-      page-break-after: auto;
+      page-break-after: avoid;
       page-break-inside: auto;
     }
 
@@ -334,9 +385,9 @@
     }
 
     body.cv-page li {
-      break-inside: auto;
+      break-inside: avoid;
       margin-bottom: 0.38rem;
-      page-break-inside: auto;
+      page-break-inside: avoid;
     }
 
     body.cv-page a,
@@ -423,19 +474,26 @@
   </div>
 </header>
 
-<p class="cv-actions no-print">
-  <button class="btn btn--primary" type="button" onclick="printCv('pdf')">Export as PDF</button>
-  <button class="btn btn--primary" type="button" onclick="printCv('paper')">Print</button>
-</p>
+<div class="cv-actions no-print">
+  <div class="cv-export-actions">
+  <button class="btn btn--primary" type="button" onclick="printCv('pdf')">PDF出力</button>
+  <button class="btn btn--primary" type="button" onclick="printCv('paper')">印刷</button>
+  </div>
+  <nav class="cv-language-switch" aria-label="CV language">
+    <a href="/cv/" lang="ja" hreflang="ja" aria-label="日本語" data-cv-language="ja" aria-current="page">JA</a>
+    <span aria-hidden="true">/</span>
+    <a href="/cv/en/" lang="en" hreflang="en" aria-label="English" data-cv-language="en">EN</a>
+  </nav>
+</div>
 
 <nav class="cv-toc no-print" aria-label="CV sections">
   <ul class="cv-toc__list">
-    <li><a href="#education">Education</a></li>
-    <li><a href="#international-conferences">International Conferences</a></li>
-    <li><a href="#domestic-conferences">Domestic Conferences</a></li>
-    <li><a href="#awards">Awards</a></li>
+    <li><a href="#education">学歴</a></li>
+    <li><a href="#international-conferences">国際会議</a></li>
+    <li><a href="#domestic-conferences">国内会議</a></li>
+    <li><a href="#awards">受賞</a></li>
     
-    <li><a href="#experiences">Experiences</a></li>
+    <li><a href="#experiences">経歴・活動</a></li>
     
     
   </ul>
@@ -454,19 +512,54 @@
 </script>
 
 <div id="cv-entries">
-  <h2 id="education">Education</h2>
-  <ul>
-    <li><strong>Doctoral Student / 博士後期課程</strong> [2025.04 - ]<br /> <a href="https://www.soken.ac.jp/en/">Graduate Institute for Advanced Studies, SOKENDAI.</a> / <a href="https://www.soken.ac.jp/">総合研究大学院大学</a><br /><a href="https://yokoi-lab.net/">Yokoi Lab / 横井研究室</a><br />Supervisor: Assoc. Prof. Sho Yokoi<br /></li>
-    <li><strong>Master of Information Science / 修士（情報科学）</strong> [2023.04 - 2025.03]<br /><a href="https://www.is.tohoku.ac.jp/en/">Graduate School of Information Sciences, Tohoku University.</a> / <a href="https://www.is.tohoku.ac.jp/">東北大学大学院情報科学研究科</a><br />Supervisor: Prof. Jun Suzuki &amp; Assoc. Prof. Keisuke Sakaguchi<br /><i data-award-date="2025-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://www.is.tohoku.ac.jp/jp/activity/award/detail---id-1593.html">Dean Award / 研究科長賞</a> (4/126)</li>
-    <li><strong>Bachelor of Engineering / 学士（工学）</strong> [2020.04 - 2023.03]<br /><a href="https://www.eng.tohoku.ac.jp/english/">School of Engineering, Tohoku University.</a> / <a href="https://www.eng.tohoku.ac.jp/">東北大学工学部</a><br />Supervisor: Prof. Kentaro Inui &amp; Assoc. Prof. Keisuke Sakaguchi<br /><i data-award-date="2023-03" class="fa-solid fa-award" style="color: #5d9679;"></i>Early Graduation / 早期卒業 (1/252)</li>
-  </ul>
 
-  <h2 id="international-conferences">International Conferences</h2>
+  <h2 id="education">学歴</h2>
+  <ul>
+
+  <li id="sokendai-doctoral">
+    <strong>博士後期課程</strong>
+    [2025.04 - 現在]<br />
+    
+    <a href="https://www.soken.ac.jp/">総合研究大学院大学</a><br />
+    <a href="https://yokoi-lab.net/">横井研究室</a><br />
+    指導教員: 横井祥 准教授
+    
+  </li>
+
+  <li id="tohoku-master">
+    <strong>修士（情報科学）</strong>
+    [2023.04 - 2025.03]<br />
+    
+    <a href="https://www.is.tohoku.ac.jp/">東北大学大学院情報科学研究科</a><br />
+    
+    指導教員: 鈴木潤 教授・坂口慶祐 准教授
+    <br />
+    <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://www.is.tohoku.ac.jp/jp/activity/award/detail---id-1593.html">研究科長賞</a> (4/126)
+
+    
+  </li>
+
+  <li id="tohoku-bachelor">
+    <strong>学士（工学）</strong>
+    [2020.04 - 2023.03]<br />
+    
+    <a href="https://www.eng.tohoku.ac.jp/">東北大学工学部</a><br />
+    
+    指導教員: 乾健太郎 教授・坂口慶祐 准教授
+    <br />
+    <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> 早期卒業 (1/252)
+
+    
+  </li>
+
+</ul>
+
+  <h2 id="international-conferences">国際会議</h2>
 
   <div>
   <ol reversed="">
     
-    <li>
+    <li id="cv-202703-eacl-sasaki" class="cv-award-source">
         
 
 
@@ -497,19 +590,18 @@
 In
 <i>Findings of the Association for Computational Linguistics: EACL 2027 (to appear)</i>.
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://arxiv.org/abs/2606.03982" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        arXiv
-    </a></span>
+<span class="link-row"><a href="https://arxiv.org/abs/2606.03982" target="_blank" class="link-btn btn">
+    <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    arXiv
+  </a></span>
+
 
 
       </li>
     
-    <li>
+    <li id="cv-202611-emnlp-kiya" class="cv-award-source">
         
 
 
@@ -548,24 +640,21 @@ In
 
     <strong>(Poster)</strong>
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://aclanthology.org/2026.emnlp-main.1366/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        ACL Anthology
-    </a><a href="https://arxiv.org/abs/2609.09085" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        arXiv
-    </a></span>
+<span class="link-row"><a href="https://aclanthology.org/2026.emnlp-main.1366/" target="_blank" class="link-btn btn">
+    <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    ACL Anthology
+  </a><a href="https://arxiv.org/abs/2609.09085" target="_blank" class="link-btn btn">
+    <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    arXiv
+  </a></span>
+
 
 
       </li>
     
-    <li>
+    <li id="cv-202607-icml-yoneda" class="cv-award-source">
         
 
 
@@ -596,24 +685,21 @@ In
 In
 <i>Forty-third International Conference on Machine Learning</i>.
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://softmatcha.github.io/v2/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/softmatcha-logo.png" alt="Project Page logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        Project Page
-    </a><a href="https://arxiv.org/abs/2602.10908" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        arXiv
-    </a></span>
+<span class="link-row"><a href="https://softmatcha.github.io/v2/" target="_blank" class="link-btn btn">
+    <img src="/assets/softmatcha-logo.png" alt="プロジェクトページ logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    プロジェクトページ
+  </a><a href="https://arxiv.org/abs/2602.10908" target="_blank" class="link-btn btn">
+    <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    arXiv
+  </a></span>
+
 
 
       </li>
     
-    <li>
+    <li id="cv-202512-aacl-sasaki" class="cv-award-source">
         
 
 
@@ -644,29 +730,24 @@ In
 In
 <i>Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL 2025)</i>.
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://aclanthology.org/2025.ijcnlp-short.36/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        ACL Anthology
-    </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:Y0pCki6q_DkC" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
-        
-        Google Scholar
-    </a><a href="https://arxiv.org/abs/2509.04432" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        arXiv
-    </a></span>
+<span class="link-row"><a href="https://aclanthology.org/2025.ijcnlp-short.36/" target="_blank" class="link-btn btn">
+    <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    ACL Anthology
+  </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:Y0pCki6q_DkC" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
+    Google Scholar
+  </a><a href="https://arxiv.org/abs/2509.04432" target="_blank" class="link-btn btn">
+    <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    arXiv
+  </a></span>
+
 
 
       </li>
     
-    <li>
+    <li id="cv-202511-emnlp-inaba" class="cv-award-source">
         
 
 
@@ -700,29 +781,24 @@ In
 In
 <i>Findings of the Association for Computational Linguistics: EMNLP 2025</i>.
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://aclanthology.org/2025.findings-emnlp.725/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        ACL Anthology
-    </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:UeHWp8X0CEIC" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
-        
-        Google Scholar
-    </a><a href="https://arxiv.org/abs/2503.06394" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        arXiv
-    </a></span>
+<span class="link-row"><a href="https://aclanthology.org/2025.findings-emnlp.725/" target="_blank" class="link-btn btn">
+    <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    ACL Anthology
+  </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:UeHWp8X0CEIC" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
+    Google Scholar
+  </a><a href="https://arxiv.org/abs/2503.06394" target="_blank" class="link-btn btn">
+    <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    arXiv
+  </a></span>
+
 
 
       </li>
     
-    <li>
+    <li id="cv-202511-blackboxnlp-takahashi" class="cv-award-source">
         
 
 
@@ -747,29 +823,24 @@ In
 In
 <i>BlackboxNLP 2025: The 8th Workshop on Analyzing and Interpreting Neural Networks for NLP</i>.
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://aclanthology.org/2025.blackboxnlp-1.11/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        ACL Anthology
-    </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:IjCSPb-OGe4C" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
-        
-        Google Scholar
-    </a><a href="https://arxiv.org/abs/2406.06032" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        arXiv
-    </a></span>
+<span class="link-row"><a href="https://aclanthology.org/2025.blackboxnlp-1.11/" target="_blank" class="link-btn btn">
+    <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    ACL Anthology
+  </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:IjCSPb-OGe4C" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
+    Google Scholar
+  </a><a href="https://arxiv.org/abs/2406.06032" target="_blank" class="link-btn btn">
+    <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    arXiv
+  </a></span>
+
 
 
       </li>
     
-    <li>
+    <li id="cv-202504-naacl-kamoda" class="cv-award-source">
         
 
 
@@ -797,34 +868,27 @@ In
 In
 <i>Findings of the Association for Computational Linguistics: NAACL 2025</i>.
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://aclanthology.org/2025.findings-naacl.355/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        ACL Anthology
-    </a><a href="https://arxiv.org/abs/2501.15754" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        arXiv
-    </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:u5HHmVD_uO8C" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
-        
-        Google Scholar
-    </a><a href="https://github.com/gokamoda/lm-detokenization" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-github" style="margin-right: 0.15em;"></i>
-        
-        GitHub
-    </a></span>
+<span class="link-row"><a href="https://aclanthology.org/2025.findings-naacl.355/" target="_blank" class="link-btn btn">
+    <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    ACL Anthology
+  </a><a href="https://arxiv.org/abs/2501.15754" target="_blank" class="link-btn btn">
+    <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    arXiv
+  </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:u5HHmVD_uO8C" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
+    Google Scholar
+  </a><a href="https://github.com/gokamoda/lm-detokenization" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-github" style="margin-right: 0.15em;"></i>
+    GitHub
+  </a></span>
+
 
 
       </li>
     
-    <li>
+    <li id="cv-202504-iclr-deguchi" class="cv-award-source">
         
 
 
@@ -855,34 +919,27 @@ In
 In
 <i>The Thirteenth International Conference on Learning Representations (ICLR 2025)</i>.
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://openreview.net/forum?id=Q6PAnqYVpo" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        OpenReview
-    </a><a href="https://arxiv.org/abs/2503.03703" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        arXiv
-    </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:qjMakFHDy7sC" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
-        
-        Google Scholar
-    </a><a href="https://softmatcha.github.io/v1/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/softmatcha-logo.png" alt="Project Page logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        Project Page
-    </a></span>
+<span class="link-row"><a href="https://openreview.net/forum?id=Q6PAnqYVpo" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    OpenReview
+  </a><a href="https://arxiv.org/abs/2503.03703" target="_blank" class="link-btn btn">
+    <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    arXiv
+  </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:qjMakFHDy7sC" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
+    Google Scholar
+  </a><a href="https://softmatcha.github.io/v1/" target="_blank" class="link-btn btn">
+    <img src="/assets/softmatcha-logo.png" alt="プロジェクトページ logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    プロジェクトページ
+  </a></span>
+
 
 
       </li>
     
-    <li>
+    <li id="cv-202501-coling-kamoda" class="cv-award-source">
         
 
 
@@ -904,29 +961,24 @@ In
 In
 <i>Proceedings of the 31st International Conference on Computational Linguistics (COLING 2025)</i>.
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://aclanthology.org/2025.coling-main.588/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        ACL Anthology
-    </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:9yKSN-GCB0IC" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
-        
-        Google Scholar
-    </a><a href="https://github.com/gokamoda/lfqa-weighted-eval" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-github" style="margin-right: 0.15em;"></i>
-        
-        GitHub
-    </a></span>
+<span class="link-row"><a href="https://aclanthology.org/2025.coling-main.588/" target="_blank" class="link-btn btn">
+    <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    ACL Anthology
+  </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:9yKSN-GCB0IC" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
+    Google Scholar
+  </a><a href="https://github.com/gokamoda/lfqa-weighted-eval" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-github" style="margin-right: 0.15em;"></i>
+    GitHub
+  </a></span>
+
 
 
       </li>
     
-    <li>
+    <li id="cv-202311-emnlp-kamoda" class="cv-award-source">
         
 
 
@@ -948,29 +1000,22 @@ In
 In
 <i>Findings of the Association for Computational Linguistics: EMNLP 2023</i>.
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://aclanthology.org/2023.findings-emnlp.236/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        ACL Anthology
-    </a><a href="https://arxiv.org/abs/2310.17121" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        arXiv
-    </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:d1gkVwhDpl0C" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
-        
-        Google Scholar
-    </a><a href="https://github.com/gokamoda/TTA4FactualProbing" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-github" style="margin-right: 0.15em;"></i>
-        
-        GitHub
-    </a></span>
+<span class="link-row"><a href="https://aclanthology.org/2023.findings-emnlp.236/" target="_blank" class="link-btn btn">
+    <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    ACL Anthology
+  </a><a href="https://arxiv.org/abs/2310.17121" target="_blank" class="link-btn btn">
+    <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    arXiv
+  </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:d1gkVwhDpl0C" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
+    Google Scholar
+  </a><a href="https://github.com/gokamoda/TTA4FactualProbing" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-github" style="margin-right: 0.15em;"></i>
+    GitHub
+  </a></span>
+
 
 
       </li>
@@ -980,12 +1025,12 @@ In
 
 </div>
 
-  <h2 id="domestic-conferences">Domestic Conferences</h2>
+  <h2 id="domestic-conferences">国内会議</h2>
 
   <div>
   <ol reversed="">
     
-    <li>
+    <li id="cv-202608-yans-kamoda" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1001,19 +1046,22 @@ In
 (2026).<br />
 <strong>大規模言語モデルにおける文内Attentionメカニズムの分析</strong>.<br />
 第21回言語処理若手シンポジウム (YANS).
-    <br />
-        <i data-award-venue="YANS 2026" data-award-date="2026-08" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://yans.anlp.jp/entry/award" target="_blank">奨励賞 (22/231)</a>
-
 
     <br />
-    <span class="link-row"><a href="https://yans.anlp.jp/entry/yans2026program" target="_blank" class="link-btn btn">
-        
-        YANS 2026 プログラム
-    </a></span>
+        <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://yans.anlp.jp/entry/award">奨励賞</a> (22/231)
+
+
+<br />
+
+<span class="link-row"><a href="https://yans.anlp.jp/entry/yans2026program" target="_blank" class="link-btn btn">
+    YANS 2026
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202603-nlp-yoneda" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1041,22 +1089,24 @@ In
 (2026).<br />
 <strong>SoftMatcha 2: 1兆語規模コーパスの超高速かつ柔らかい検索</strong>.<br />
 言語処理学会 第32回年次大会.
-    <br />
-        <i data-award-venue="NLP 2026" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 優秀賞 (13/789件)</a>
-
 
     <br />
-    <span class="link-row"><a href="https://softmatcha.github.io/v2/ja/" target="_blank" class="link-btn btn">
-        
-        Project Page
-    </a><a href="https://www.anlp.jp/proceedings/annual_meeting/2026/#Q1-5" target="_blank" class="link-btn btn">
-        
-        NLP 2026 プログラム
-    </a></span>
+        <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://anlp.jp/nlp2026/award.html">言語処理学会第32回年次大会 優秀賞</a> (13/789)
+
+
+<br />
+
+<span class="link-row"><a href="https://softmatcha.github.io/v2/ja/" target="_blank" class="link-btn btn">
+    プロジェクトページ
+  </a><a href="https://www.anlp.jp/proceedings/annual_meeting/2026/#Q1-5" target="_blank" class="link-btn btn">
+    NLP 2026
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202603-nlp-ohashi" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1090,19 +1140,22 @@ In
 (2026).<br />
 <strong>注意機構における Attention Sink のバイアス項的解釈</strong>.<br />
 言語処理学会 第32回年次大会.
-    <br />
-        <i data-award-venue="NLP 2026" data-include-in-awards="false" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 若手奨励賞 (21/517件)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
-
 
     <br />
-    <span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2026/#B6-15" target="_blank" class="link-btn btn">
-        
-        NLP 2026 プログラム
-    </a></span>
+        <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://anlp.jp/nlp2026/award.html">言語処理学会第32回年次大会 若手奨励賞</a> (21/517) <small class="award-recipient">— 筆頭著者が受賞</small>
+
+
+<br />
+
+<span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2026/#B6-15" target="_blank" class="link-btn btn">
+    NLP 2026
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202603-nlp-kiya" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1136,19 +1189,22 @@ In
 (2026).<br />
 <strong>Attention Sink および Massive Activation の発生機序の分解</strong>.<br />
 言語処理学会 第32回年次大会.
-    <br />
-        <i data-award-venue="NLP 2026" data-include-in-awards="false" data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2026/award.html" target="_blank">言語処理学会第32回年次大会 若手奨励賞 (21/517件)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
-
 
     <br />
-    <span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2026/#B6-13" target="_blank" class="link-btn btn">
-        
-        NLP 2026 プログラム
-    </a></span>
+        <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://anlp.jp/nlp2026/award.html">言語処理学会第32回年次大会 若手奨励賞</a> (21/517) <small class="award-recipient">— 筆頭著者が受賞</small>
+
+
+<br />
+
+<span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2026/#B6-13" target="_blank" class="link-btn btn">
+    NLP 2026
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202509-yans-kamoda" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1167,12 +1223,16 @@ In
 (2025).<br />
 <strong>密度比の直接推定に基づく言語モデルの出力較正</strong>.<br />
 第20回言語処理若手シンポジウム (YANS).
+
     
+
+
+
 
 
       </li>
     
-    <li>
+    <li id="cv-202503-nlp-satoh" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1191,20 +1251,21 @@ In
 (2025).<br />
 <strong>言語モデルの内部表現における文法情報の局所性について</strong>.<br />
 言語処理学会 第31回年次大会, pp. 697-701.
+
     
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2025/#P2-20" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        予稿
-    </a></span>
+<span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2025/#P2-20" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    予稿
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202503-nlp-sasaki" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1229,21 +1290,23 @@ In
 (2025).<br />
 <strong>LM は日本の時系列構造をどうエンコードするか</strong>.<br />
 言語処理学会 第31回年次大会, pp. 2642-2647.
-    <br />
-        <i data-award-venue="NLP 2025" data-award-date="2025-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2025/award.html" target="_blank">日本経済新聞社 CDIO室賞</a>
-
 
     <br />
-    <span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2025/#A7-5" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        予稿
-    </a></span>
+        <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://anlp.jp/nlp2025/award.html">日本経済新聞社 CDIO室賞</a>
+
+
+<br />
+
+<span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2025/#A7-5" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    予稿
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202503-nlp-kudo" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1262,30 +1325,27 @@ In
 (2025).<br />
 <strong>日本語バイト符号化マスク言語モデルの開発と分析</strong>.<br />
 言語処理学会 第31回年次大会, pp. 3356-3361.
+
     
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2025/#Q8-5" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        予稿
-    </a><a href="https://huggingface.co/collections/tohoku-nlp/bybert-jp-68ca50cd4ea72d6d6b348fcd" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/hf-logo.svg" alt="ByBERT-JP logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        ByBERT-JP
-    </a><a href="https://huggingface.co/collections/tohoku-nlp/bygpt-jp-68ccbe1f36bc9c5b20f3d59e" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/hf-logo.svg" alt="ByGPT-JP logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        ByGPT-JP
-    </a></span>
+<span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2025/#Q8-5" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    予稿
+  </a><a href="https://huggingface.co/collections/tohoku-nlp/bybert-jp-68ca50cd4ea72d6d6b348fcd" target="_blank" class="link-btn btn">
+    <img src="/assets/hf-logo.svg" alt="ByBERT-JP logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    ByBERT-JP
+  </a><a href="https://huggingface.co/collections/tohoku-nlp/bygpt-jp-68ccbe1f36bc9c5b20f3d59e" target="_blank" class="link-btn btn">
+    <img src="/assets/hf-logo.svg" alt="ByGPT-JP logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    ByGPT-JP
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202503-nlp-kobayashi" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1304,21 +1364,23 @@ In
 (2025).<br />
 <strong>層の冗長性と層同士の独立性に基づく言語モデルの層交換の成否の特徴づけ</strong>.<br />
 言語処理学会 第31回年次大会, pp. 1751-1756.
-    <br />
-        <i data-award-venue="NLP 2025" data-include-in-awards="false" data-award-date="2025-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://anlp.jp/nlp2025/award.html" target="_blank">若手奨励賞 (20/487)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
-
 
     <br />
-    <span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2025/#A5-1" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        予稿
-    </a></span>
+        <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://anlp.jp/nlp2025/award.html">若手奨励賞</a> (20/487) <small class="award-recipient">— 筆頭著者が受賞</small>
+
+
+<br />
+
+<span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2025/#A5-1" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    予稿
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202503-nlp-kamoda" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1343,20 +1405,21 @@ In
 (2025).<br />
 <strong>言語モデルのパラメータから探るDetokenizationメカニズム</strong>.<br />
 言語処理学会 第31回年次大会, pp. 634-639.
+
     
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2025/#P2-9" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        予稿
-    </a></span>
+<span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2025/#P2-9" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    予稿
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202503-nlp-deguchi" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1384,20 +1447,21 @@ In
 (2025).<br />
 <strong>SoftMatcha: 大規模コーパス検索のための柔らかくも高速なパターンマッチャー</strong>.<br />
 言語処理学会 第31回年次大会, pp. 3310-3315.
+
     
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2025/#P8-20" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        予稿
-    </a></span>
+<span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2025/#P8-20" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    予稿
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202411-ibis-kamoda" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1416,20 +1480,21 @@ In
 (2024).<br />
 <strong>文脈内学習設定における言語モデルの出力較正</strong>.<br />
 第27回情報論的学習理論ワークショップ (IBIS), pp. 1-R-095.
+
     
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://ibisml.org/ibis2024/posters/" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        IBIS 2024 プログラム
-    </a></span>
+<span class="link-row"><a href="https://ibisml.org/ibis2024/posters/" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    IBIS 2024
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202409-yans-kobayashi" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1448,13 +1513,18 @@ In
 (2024).<br />
 <strong>層同士の接続可能性と各層が影響を与える部分空間の重なり度合いの関係性</strong>.<br />
 第19回言語処理若手シンポジウム (YANS).
+
     <br />
-        <i data-award-venue="YANS 2024" data-include-in-awards="false" data-award-date="2024-09" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://yans.anlp.jp/entry/award" target="_blank">若手奨励賞 (23/187)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
+        <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://yans.anlp.jp/entry/award">奨励賞</a> (23/187) <small class="award-recipient">— 筆頭著者が受賞</small>
+
+
+
+
 
 
       </li>
     
-    <li>
+    <li id="cv-202409-yans-ito" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1473,12 +1543,16 @@ In
 (2024).<br />
 <strong>事前学習–文脈内学習パラダイムで生じる頻度バイアスの較正</strong>.<br />
 第19回言語処理若手シンポジウム (YANS).
+
     
+
+
+
 
 
       </li>
     
-    <li>
+    <li id="cv-202409-yans-deguchi" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1503,22 +1577,25 @@ In
 (2024).<br />
 <strong>柔らかいgrep/KWICに向けて：高速単語列マッチングの埋め込み表現による連続化</strong>.<br />
 第19回言語処理若手シンポジウム (YANS).
-    <br />
-        <i data-award-venue="YANS 2024" data-include-in-awards="false" data-award-date="2024-09" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://yans.anlp.jp/entry/award" target="_blank">デモ賞 (1/15)</a> <small class="award-recipient">— 筆頭著者が受賞</small>, <br />
-        <i data-award-venue="YANS 2024" data-include-in-awards="false" data-award-date="2024-09" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://yans.anlp.jp/entry/award" target="_blank">株式会社リクルート賞</a> <small class="award-recipient">— 筆頭著者が受賞</small>
-
 
     <br />
-    <span class="link-row"><a href="https://softmatcha.github.io/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/softmatcha-logo.png" alt="Project Page logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        Project Page
-    </a></span>
+        <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://yans.anlp.jp/entry/award">デモ賞</a> (1/15) <small class="award-recipient">— 筆頭著者が受賞</small>
+<br />
+        <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://yans.anlp.jp/entry/award">株式会社リクルート賞</a> <small class="award-recipient">— 筆頭著者が受賞</small>
+
+
+<br />
+
+<span class="link-row"><a href="https://softmatcha.github.io/" target="_blank" class="link-btn btn">
+    <img src="/assets/softmatcha-logo.png" alt="プロジェクトページ logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    プロジェクトページ
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202405-jsai-kumagae" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1537,20 +1614,21 @@ In
 (2024).<br />
 <strong>大規模言語モデルの情報推薦バイアスの較正</strong>.<br />
 2024年度 人工知能学会全国大会 (第38回), pp. 3F1-GS-10-03.
+
     
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://www.jstage.jst.go.jp/article/pjsai/JSAI2024/0/JSAI2024_3F1GS1003/_article/-char/ja" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        予稿
-    </a></span>
+<span class="link-row"><a href="https://www.jstage.jst.go.jp/article/pjsai/JSAI2024/0/JSAI2024_3F1GS1003/_article/-char/ja" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    予稿
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202403-nlp-takahashi" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1572,21 +1650,23 @@ In
 (2024).<br />
 <strong>言語モデルからの知識削除：頻出実体の知識は副作用が破滅的</strong>.<br />
 言語処理学会 第30回年次大会, pp. 2864-2869.
-    <br />
-        <i data-award-venue="NLP 2024" data-include-in-awards="false" data-award-date="2024-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://www.anlp.jp/nlp2025/award.html" target="_blank">若手奨励賞 (18/427)</a> <small class="award-recipient">— 筆頭著者が受賞</small>
-
 
     <br />
-    <span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2024/#P10-3" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        予稿
-    </a></span>
+        <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://www.anlp.jp/nlp2025/award.html">若手奨励賞</a> (18/427) <small class="award-recipient">— 筆頭著者が受賞</small>
+
+
+<br />
+
+<span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2024/#P10-3" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    予稿
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202403-nlp-kamoda" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1605,21 +1685,23 @@ In
 (2024).<br />
 <strong>長文生成の多面的評価:人手評価と自動評価の向上を目指して</strong>.<br />
 言語処理学会 第30回年次大会, pp. 673-678.
-    <br />
-        <i data-award-venue="NLP 2024" data-award-date="2024-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://www.anlp.jp/nlp2024/award.html" target="_blank">優秀賞 (12/599)</a>
-
 
     <br />
-    <span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2024/#C3-2" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        予稿
-    </a></span>
+        <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://www.anlp.jp/nlp2024/award.html">優秀賞</a> (12/599)
+
+
+<br />
+
+<span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2024/#C3-2" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    予稿
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    <li id="cv-202303-nlp-kamoda" class="cv-award-source">
         
 <!-- https://www.anlp.jp/guide/guideline.html -->
 
@@ -1637,16 +1719,17 @@ In
 (2023).<br />
 <strong>Test-time Augmentation for Factual Probing</strong>.<br />
 言語処理学会 第29回年次大会, pp. 1350-1355.
+
     
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2023/#D6-1" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        予稿
-    </a></span>
+<span class="link-row"><a href="https://www.anlp.jp/proceedings/annual_meeting/2023/#D6-1" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    予稿
+  </a></span>
+
+
 
       </li>
     
@@ -1655,251 +1738,448 @@ In
 
 </div>
 
-  <h2 id="awards">Awards</h2>
+  <h2 id="awards">受賞</h2>
+
   <div>
-  <ol reversed="" id="cv-awards-list"></ol>
+  <ol reversed="" id="cv-awards-list">
+    
+      
+      
+      
+      
+      
+      
+      <li data-award-date="2026-08">
+        <strong>YANS 2026 · <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://yans.anlp.jp/entry/award">奨励賞</a> (22/231)
+</strong>
+        <a class="cv-awards__context" href="#cv-202608-yans-kamoda">大規模言語モデルにおける文内Attentionメカニズムの分析</a>
+      </li>
+    
+      
+      
+      
+      
+      
+      
+      <li data-award-date="2026-05">
+        <strong><i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="/assets/certificates/emnlp2026-outstanding-reviewer.pdf">EMNLP 2026 優秀査読者賞（ARR 2026年5月）</a>
+</strong>
+        <a class="cv-awards__context" href="#cv-202505-arr-reviewer">ACL Rolling Review (ARR) 査読者</a>
+      </li>
+    
+      
+      
+      
+      
+      
+      
+      <li data-award-date="2026-03">
+        <strong><i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://llm-jp.github.io/tuning-competition/">総合2位 / オープン部門1位</a>
+</strong>
+        <a class="cv-awards__context" href="#cv-202603-ft-llm">LLM-JP ファインチューニングコンペ (Team dentaku)</a>
+      </li>
+    
+      
+      
+      
+      
+      
+      
+      <li data-award-date="2026-03">
+        <strong>NLP 2026 · <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://anlp.jp/nlp2026/award.html">言語処理学会第32回年次大会 優秀賞</a> (13/789)
+</strong>
+        <a class="cv-awards__context" href="#cv-202603-nlp-yoneda">SoftMatcha 2: 1兆語規模コーパスの超高速かつ柔らかい検索</a>
+      </li>
+    
+      
+      
+      
+      
+      
+      
+      <li data-award-date="2025-03">
+        <strong>NLP 2025 · <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://anlp.jp/nlp2025/award.html">日本経済新聞社 CDIO室賞</a>
+</strong>
+        <a class="cv-awards__context" href="#cv-202503-nlp-sasaki">LM は日本の時系列構造をどうエンコードするか</a>
+      </li>
+    
+      
+      
+      
+      
+      
+      
+      <li data-award-date="2025-03">
+        <strong><i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://www.is.tohoku.ac.jp/jp/activity/award/detail---id-1593.html">研究科長賞</a> (4/126)
+</strong>
+        <a class="cv-awards__context" href="#tohoku-master">修士（情報科学）</a>
+      </li>
+    
+      
+      
+      
+      
+      
+      
+      <li data-award-date="2024-03">
+        <strong>NLP 2024 · <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://www.anlp.jp/nlp2024/award.html">優秀賞</a> (12/599)
+</strong>
+        <a class="cv-awards__context" href="#cv-202403-nlp-kamoda">長文生成の多面的評価:人手評価と自動評価の向上を目指して</a>
+      </li>
+    
+      
+      
+      
+      
+      
+      
+      <li data-award-date="2023-03">
+        <strong><i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> 早期卒業 (1/252)
+</strong>
+        <a class="cv-awards__context" href="#tohoku-bachelor">学士（工学）</a>
+      </li>
+    
+  </ol>
 </div>
 
-  <h2 id="experiences">Experiences</h2>
+  <h2 id="experiences">経歴・活動</h2>
+
   <div>
   <ul>
     
-    <li>
-        <strong>NLP若手の会 (YANS) Committee Member</strong>
-[2026.03
-- Present]<br />
+    
+    
+    <li id="cv-202611-sbint" class="cv-award-source">
+        <strong>SB Intuitions株式会社 インターン</strong>
 
-第21回言語処理若手シンポジウム (YANS2026) 実行委員
-<br />
+[2026.11
+- 現在]<br />
 
 
 
-    <span class="link-row"><a href="https://yans.anlp.jp/about" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        YANS
-    </a><a href="https://yans.anlp.jp/entry/yans2026members" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        Committee
-    </a></span>
+
+
 
       </li>
     
-    <li>
+    
+    
+    <li id="cv-202603-yans" class="cv-award-source">
+        <strong>NLP若手の会 (YANS) 実行委員</strong>
+
+[2026.03
+- 現在]<br />
+
+
+第21回言語処理若手シンポジウム (YANS2026) 実行委員<br />
+
+
+
+<span class="link-row"><a href="https://yans.anlp.jp/about" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    YANS
+  </a><a href="https://yans.anlp.jp/entry/yans2026members" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    実行委員
+  </a></span>
+
+
+
+      </li>
+    
+    
+    
+    <li id="cv-202505-arr-reviewer" class="cv-award-source">
+        <strong>ACL Rolling Review (ARR) 査読者</strong>
+
+[2025.05
+- 現在]<br />
+
+
+ACL Rolling Reviewの5サイクルで計19件を査読。<br />
+2025: <a href="https://openreview.net/group?id=aclweb.org/ACL/ARR/2025/May" target="_blank">5月</a> (4), <a href="https://openreview.net/group?id=aclweb.org/ACL/ARR/2025/July" target="_blank">7月</a> (2)<br />
+2026: <a href="https://openreview.net/group?id=aclweb.org/ACL/ARR/2026/March" target="_blank">3月</a> (4), <a href="https://openreview.net/group?id=aclweb.org/ACL/ARR/2026/May" target="_blank">5月</a> (6), <a href="https://openreview.net/group?id=aclweb.org/ACL/ARR/2026/October" target="_blank">10月</a> (3)<br />
+
+<i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="/assets/certificates/emnlp2026-outstanding-reviewer.pdf">EMNLP 2026 優秀査読者賞（ARR 2026年5月）</a>
+<br />
+
+
+<span class="link-row"><a href="https://aclrollingreview.org/" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    ACL Rolling Review
+  </a></span>
+
+
+
+      </li>
+    
+    
+    
+    <li id="cv-202504-sokenda-srp" class="cv-award-source">
+        <strong>総合研究大学院大学 特別研究員事業</strong>
+
+[2025.04
+- 現在]<br />
+
+
+JST BOOSTによる支援。<br />
+
+
+
+<span class="link-row"><a href="https://www.soken.ac.jp/campuslife/tuition/sp_researcher_n/" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    SOKENDAI Special Researcher Program
+  </a></span>
+
+
+
+      </li>
+    
+    
+    
+    <li id="cv-202603-ft-llm" class="cv-award-source">
         <strong>LLM-JP ファインチューニングコンペ (Team dentaku)</strong>
+
 [2025.10
 
 - 2026.03]<br />
 
+
 数学タスク<br />
 
-<i data-award-date="2026-03" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://llm-jp.github.io/tuning-competition/" target="_blank">総合2位 / オープン部門1位</a><br />
-
-
-    <span class="link-row"><a href="https://llm-jp.github.io/tuning-competition/" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        LLM-JP Tuning Competition
-    </a></span>
-
-      </li>
-    
-    <li>
-        <strong>ACL Rolling Review (ARR) Reviewer</strong>
-[2025.05
-- Present]<br />
-
-Reviewed 19 submissions across 5 ACL Rolling Review cycles.<br />
-2025: <a href="https://openreview.net/group?id=aclweb.org/ACL/ARR/2025/May" target="_blank">May</a> (4), <a href="https://openreview.net/group?id=aclweb.org/ACL/ARR/2025/July" target="_blank">July</a> (2)<br />
-2026: <a href="https://openreview.net/group?id=aclweb.org/ACL/ARR/2026/March" target="_blank">March</a> (4), <a href="https://openreview.net/group?id=aclweb.org/ACL/ARR/2026/May" target="_blank">May</a> (6), <a href="https://openreview.net/group?id=aclweb.org/ACL/ARR/2026/October" target="_blank">October</a> (3)
-<br />
-
-<i data-award-date="2026-05" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="/assets/certificates/emnlp2026-outstanding-reviewer.pdf" target="_blank">Outstanding Reviewer, EMNLP 2026 (ARR May 2026)</a><br />
-
-
-    <span class="link-row"><a href="https://aclrollingreview.org/" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        ACL Rolling Review
-    </a></span>
-
-      </li>
-    
-    <li>
-        <strong>SOKENDAI Special Researcher Program</strong>
-[2025.04
-- Present]<br />
-
-Supported by JST BOOST.
+<i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://llm-jp.github.io/tuning-competition/">総合2位 / オープン部門1位</a>
 <br />
 
 
+<span class="link-row"><a href="https://llm-jp.github.io/tuning-competition/" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    LLM-JP Tuning Competition
+  </a></span>
 
-    <span class="link-row"><a href="https://www.soken.ac.jp/campuslife/tuition/sp_researcher_n/" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        SOKENDAI Special Researcher Program
-    </a></span>
+
 
       </li>
     
-    <li>
-        <strong>NINJAL Part-time Researcher</strong>
+    
+    
+    <li id="cv-202504-ninjal-part-time-researcher" class="cv-award-source">
+        <strong>国立国語研究所 非常勤研究員</strong>
+
 [2025.04
-- Present]<br />
+
+- 2026.03]<br />
 
 
 
-    <span class="link-row"><a href="https://www.ninjal.ac.jp/info/researcher/" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        NINJAL
-    </a></span>
+
+<span class="link-row"><a href="https://www.ninjal.ac.jp/info/researcher/" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    NINJAL
+  </a></span>
+
+
 
       </li>
     
-    <li>
-        <strong>Tohoku University GP-DS Research Assistant</strong>
+    
+    
+    <li id="cv-202310-hakuhodo" class="cv-award-source">
+        <strong>博報堂ＤＹホールディングス 共同研究</strong>
+
+[2023.10
+
+- 2026.03]<br />
+
+
+
+
+
+
+      </li>
+    
+    
+    
+    <li id="cv-202404-tu-gpds" class="cv-award-source">
+        <strong>東北大学 GP-DS リサーチ・アシスタント</strong>
+
 [2024.04
 
 - 2025.03]<br />
 
-Competitive research fellowship
-<br />
+
+競争的研究フェローシップ<br />
 
 
 
-    <span class="link-row"><a href="https://gp-ds.tohoku.ac.jp/ja/index.html" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        GP-DS
-    </a></span>
+<span class="link-row"><a href="https://gp-ds.tohoku.ac.jp/ja/index.html" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    GP-DS
+  </a></span>
+
+
 
       </li>
     
-    <li>
-        <strong>Visiting Student at NLP Department, MBZUAI</strong>
+    
+    
+    <li id="cv-202404-tu-ta-web-computing" class="cv-award-source">
+        <strong>東北大学 ティーチングアシスタント — ウェブコンピューティング</strong>
+
+[2024年度前期]<br />
+
+
+
+
+
+
+      </li>
+    
+    
+    
+    <li id="cv-202402-mbzuai" class="cv-award-source">
+        <strong>MBZUAI 自然言語処理部門 訪問学生</strong>
+
 [2024.02
 
 - 2024.03]<br />
 
 
 
-    <span class="link-row"><a href="https://www.mbzuai.ac.ae/" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        MBZUAI
-    </a></span>
 
-      </li>
-    
-    <li>
-        <strong>Hakuhodo DY Holdings Inc. Joint Research</strong>
-[2023.10
-- Present]<br />
+<span class="link-row"><a href="https://www.mbzuai.ac.ae/" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    MBZUAI
+  </a></span>
 
 
 
       </li>
     
-    <li>
+    
+    
+    <li id="cv-202310-tu-ta-experiment-c" class="cv-award-source">
+        <strong>東北大学 ティーチングアシスタント — 学生実験C</strong>
+
+[2023年度後期]<br />
+
+
+
+
+
+
+      </li>
+    
+    
+    
+    <li id="cv-202310-akatsuki-sica" class="cv-award-source">
         <strong>AKATSUKI-SICA</strong>
+
 [2023.10
 
 - 2024.02]<br />
 
-Social Impact Creators' Accelerator Program<br />Supported by Ministry of Economy, Trade and Industry of Japan<br />
+
+Social Impact Creators’ Accelerator Program（経済産業省支援）<br />
 
 
 
-    <span class="link-row"><a href="https://mitouteki.jp/r4/events/akatsuki-sica/" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        AKATSUKI-SICA
-    </a><a href="https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/U3NWU05wcHViK2VHc3RSYTJZeFVhZz09" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/lecos-logo.png" alt="Certificate (Open Badge) logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        Certificate (Open Badge)
-    </a></span>
+<span class="link-row"><a href="https://mitouteki.jp/r4/events/akatsuki-sica/" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    AKATSUKI-SICA
+  </a><a href="https://www.openbadge-global.com/ns/portal/openbadge/public/assertions/detail/U3NWU05wcHViK2VHc3RSYTJZeFVhZz09" target="_blank" class="link-btn btn">
+    <img src="/assets/lecos-logo.png" alt="修了証（オープンバッジ） logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    修了証（オープンバッジ）
+  </a></span>
+
+
 
       </li>
     
-    <li>
-        <strong>NS Solutions R&amp;D Internship</strong>
-[2023.09
-
-- 2023.09]<br />
-
-
-
-    <span class="link-row"><a href="https://www.nssol.nipponsteel.com/recruiting/internship/" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        NS Solutions
-    </a></span>
-
-      </li>
     
-    <li>
-        <strong>AI王 Committee Member</strong>
+    
+    <li id="cv-202305-aio" class="cv-award-source">
+        <strong>AI王 運営委員</strong>
+
 [2023.05
 
 - 2024.01]<br />
 
 
 
-    <span class="link-row"><a href="https://sites.google.com/view/project-aio/competition4?pli=1" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        AI王
-    </a><a href="https://youtu.be/5pT5t6e_bLo" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-youtube" style="margin-right: 0.15em;"></i>
-        
-        YouTube
-    </a><a href="https://toyokeizai.net/articles/-/732641?page=5" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        News: 東洋経済
-    </a><a href="https://news.mynavi.jp/techplus/article/20240206-2877452/?&amp;utm_medium=email&amp;utm_campaign=20240213" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        News: Tech+
-    </a></span>
+
+<span class="link-row"><a href="https://sites.google.com/view/project-aio/competition4?pli=1" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    AI王
+  </a><a href="https://youtu.be/5pT5t6e_bLo" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-youtube" style="margin-right: 0.15em;"></i>
+    YouTube
+  </a><a href="https://toyokeizai.net/articles/-/732641?page=5" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    報道：東洋経済
+  </a><a href="https://news.mynavi.jp/techplus/article/20240206-2877452/?&amp;utm_medium=email&amp;utm_campaign=20240213" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    報道：Tech+
+  </a></span>
+
+
 
       </li>
     
-    <li>
+    
+    
+    <li id="cv-202309-nssol" class="cv-award-source">
+        <strong>日鉄ソリューションズ 研究開発インターン</strong>
+
+[2023.09
+
+- 2023.09]<br />
+
+
+
+
+<span class="link-row"><a href="https://www.nssol.nipponsteel.com/recruiting/internship/" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    NS Solutions
+  </a></span>
+
+
+
+      </li>
+    
+    
+    
+    <li id="cv-202103-infratop" class="cv-award-source">
         <strong>Infratop (DMM WebCamp)</strong>
+
 [2021.03
 
 - 2023.08]<br />
 
-Programming Mentor &amp; School Management Member<br />
+
+プログラミング指導・スクール運営<br />
 
 
 
-    <span class="link-row"><a href="https://web-camp.io/" target="_blank" class="link-btn btn">
-        
-        <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
-        
-        DMM WebCamp
-    </a></span>
+<span class="link-row"><a href="https://web-camp.io/" target="_blank" class="link-btn btn">
+    <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right: 0.15em;"></i>
+    DMM WebCamp
+  </a></span>
+
+
+
+      </li>
+    
+    
+    
+    <li id="cv-202302-chuo-research-guidance" class="cv-award-source">
+        <strong>群馬県立中央中等教育学校 研究発表への指導・助言</strong>
+
+[2023年2月・3月]<br />
+
+
+
+
+
 
       </li>
     
@@ -1920,53 +2200,7 @@ Programming Mentor &amp; School Management Member<br />
 
 <script>
   (function () {
-    const entries = document.getElementById('cv-entries');
-    const list = document.getElementById('cv-awards-list');
-
-    // ISO year/month keys sort newest first; equal dates retain page order.
-    const icons = Array.from(entries.querySelectorAll('.fa-award'));
-    icons.sort(function (a, b) {
-      return (b.dataset.awardDate || '').localeCompare(a.dataset.awardDate || '');
-    });
-    icons.forEach(function (icon, index) {
-      if (icon.dataset.includeInAwards === 'false') return;
-      const source = icon.closest('li');
-      if (!source) return;
-
-      // Read the award line, including annotations, up to the next line break.
-      const award = document.createElement('strong');
-      if (icon.dataset.awardVenue) {
-        award.appendChild(document.createTextNode(icon.dataset.awardVenue + ' · '));
-      }
-      let node = icon.nextSibling;
-      while (node && node.nodeName !== 'BR' &&
-             !(node.nodeType === 1 && node.classList.contains('fa-award'))) {
-        award.appendChild(node.cloneNode(true));
-        node = node.nextSibling;
-      }
-      if (!award.textContent.trim()) return;
-
-      if (!source.id) source.id = 'cv-award-source-' + (index + 1);
-      source.classList.add('cv-award-source');
-      let section = source;
-      while (section && section !== entries && section.tagName !== 'H2') {
-        section = section.previousElementSibling || section.parentElement;
-      }
-      const title = source.querySelector('strong');
-      const context = document.createElement('a');
-      context.className = 'cv-awards__context';
-      context.href = '#' + source.id;
-      context.textContent = (section && section.tagName === 'H2' ? section.textContent + ' · ' : '') +
-        (title ? title.textContent : 'View entry');
-      const item = document.createElement('li');
-      const awardIcon = document.createElement('i');
-      awardIcon.className = 'fa-solid fa-award';
-      awardIcon.style.color = '#5d9679';
-      awardIcon.setAttribute('aria-hidden', 'true');
-      item.append(awardIcon, document.createTextNode(' '), award, context);
-      list.appendChild(item);
-    });
-
+    try { localStorage.setItem('cv-language', 'ja'); } catch (error) {}
   })();
 </script>
 

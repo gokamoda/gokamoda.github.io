@@ -92,6 +92,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&family=Noto+Emoji:wght@300..700&display=swap" rel="stylesheet">
 <!-- end custom head snippets -->
 
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    try {
+      if (localStorage.getItem('cv-language') === 'en') {
+        document.querySelectorAll('#site-nav a').forEach(function (link) {
+          if (link.getAttribute('href') === "/cv/") {
+            link.href = "/cv/en/";
+          }
+        });
+      }
+    } catch (error) {}
+  });
+</script>
+
   </head>
 
   <body class="layout--splash" dir="ltr">
@@ -229,19 +244,16 @@
 In
 <i>Forty-third International Conference on Machine Learning</i>.
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://softmatcha.github.io/v2/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/softmatcha-logo.png" alt="Project Page logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        Project Page
-    </a><a href="https://arxiv.org/abs/2602.10908" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        arXiv
-    </a></span>
+<span class="link-row"><a href="https://softmatcha.github.io/v2/" target="_blank" class="link-btn btn">
+    <img src="/assets/softmatcha-logo.png" alt="プロジェクトページ logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    プロジェクトページ
+  </a><a href="https://arxiv.org/abs/2602.10908" target="_blank" class="link-btn btn">
+    <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    arXiv
+  </a></span>
+
 
 
     </li>

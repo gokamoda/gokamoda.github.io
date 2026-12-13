@@ -92,6 +92,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&family=Noto+Emoji:wght@300..700&display=swap" rel="stylesheet">
 <!-- end custom head snippets -->
 
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    try {
+      if (localStorage.getItem('cv-language') === 'en') {
+        document.querySelectorAll('#site-nav a').forEach(function (link) {
+          if (link.getAttribute('href') === "/cv/") {
+            link.href = "/cv/en/";
+          }
+        });
+      }
+    } catch (error) {}
+  });
+</script>
+
   </head>
 
   <body class="layout--splash" dir="ltr">
@@ -220,24 +235,19 @@
 In
 <i>Proceedings of the 31st International Conference on Computational Linguistics (COLING 2025)</i>.
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://aclanthology.org/2025.coling-main.588/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        ACL Anthology
-    </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:9yKSN-GCB0IC" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
-        
-        Google Scholar
-    </a><a href="https://github.com/gokamoda/lfqa-weighted-eval" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-github" style="margin-right: 0.15em;"></i>
-        
-        GitHub
-    </a></span>
+<span class="link-row"><a href="https://aclanthology.org/2025.coling-main.588/" target="_blank" class="link-btn btn">
+    <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    ACL Anthology
+  </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:9yKSN-GCB0IC" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
+    Google Scholar
+  </a><a href="https://github.com/gokamoda/lfqa-weighted-eval" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-github" style="margin-right: 0.15em;"></i>
+    GitHub
+  </a></span>
+
 
 
     </li>

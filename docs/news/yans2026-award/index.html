@@ -92,6 +92,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&family=Noto+Emoji:wght@300..700&display=swap" rel="stylesheet">
 <!-- end custom head snippets -->
 
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    try {
+      if (localStorage.getItem('cv-language') === 'en') {
+        document.querySelectorAll('#site-nav a').forEach(function (link) {
+          if (link.getAttribute('href') === "/cv/") {
+            link.href = "/cv/en/";
+          }
+        });
+      }
+    } catch (error) {}
+  });
+</script>
+
   </head>
 
   <body class="layout--splash" dir="ltr">
@@ -214,15 +229,18 @@
 (2026).<br />
 <strong>大規模言語モデルにおける文内Attentionメカニズムの分析</strong>.<br />
 第21回言語処理若手シンポジウム (YANS).
-    <br />
-        <i data-award-venue="YANS 2026" data-award-date="2026-08" class="fa-solid fa-award" style="color: #5d9679;"></i> <a href="https://yans.anlp.jp/entry/award" target="_blank">奨励賞 (22/231)</a>
-
 
     <br />
-    <span class="link-row"><a href="https://yans.anlp.jp/entry/yans2026program" target="_blank" class="link-btn btn">
-        
-        YANS 2026 プログラム
-    </a></span>
+        <i class="fa-solid fa-award" style="color: #5d9679;" aria-hidden="true"></i> <a href="https://yans.anlp.jp/entry/award">奨励賞</a> (22/231)
+
+
+<br />
+
+<span class="link-row"><a href="https://yans.anlp.jp/entry/yans2026program" target="_blank" class="link-btn btn">
+    YANS 2026
+  </a></span>
+
+
 
     </li>
   </ul>

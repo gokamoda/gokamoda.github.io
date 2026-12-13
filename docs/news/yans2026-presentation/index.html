@@ -92,6 +92,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&family=Noto+Emoji:wght@300..700&display=swap" rel="stylesheet">
 <!-- end custom head snippets -->
 
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    try {
+      if (localStorage.getItem('cv-language') === 'en') {
+        document.querySelectorAll('#site-nav a').forEach(function (link) {
+          if (link.getAttribute('href') === "/cv/") {
+            link.href = "/cv/en/";
+          }
+        });
+      }
+    } catch (error) {}
+  });
+</script>
+
   </head>
 
   <body class="layout--splash" dir="ltr">
@@ -215,11 +230,13 @@
 <strong>大規模言語モデルにおける文内Attentionメカニズムの分析</strong>.<br />
 第21回言語処理若手シンポジウム (YANS).
 
-    <br />
-    <span class="link-row"><a href="https://yans.anlp.jp/entry/yans2026program" target="_blank" class="link-btn btn">
-        
-        YANS 2026 プログラム
-    </a></span>
+<br />
+
+<span class="link-row"><a href="https://yans.anlp.jp/entry/yans2026program" target="_blank" class="link-btn btn">
+    YANS 2026
+  </a></span>
+
+
 
     </li>
   </ul>

@@ -92,6 +92,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&family=Noto+Emoji:wght@300..700&display=swap" rel="stylesheet">
 <!-- end custom head snippets -->
 
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    try {
+      if (localStorage.getItem('cv-language') === 'en') {
+        document.querySelectorAll('#site-nav a').forEach(function (link) {
+          if (link.getAttribute('href') === "/cv/") {
+            link.href = "/cv/en/";
+          }
+        });
+      }
+    } catch (error) {}
+  });
+</script>
+
   </head>
 
   <body class="layout--splash" dir="ltr">
@@ -229,29 +244,22 @@
 In
 <i>The Thirteenth International Conference on Learning Representations (ICLR 2025)</i>.
 
+<br />
 
-    <br />
-    <span class="link-row"><a href="https://openreview.net/forum?id=Q6PAnqYVpo" target="_blank" class="link-btn btn">
-        
-        <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
-        
-        OpenReview
-    </a><a href="https://arxiv.org/abs/2503.03703" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        arXiv
-    </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:qjMakFHDy7sC" target="_blank" class="link-btn btn">
-        
-        <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
-        
-        Google Scholar
-    </a><a href="https://softmatcha.github.io/v1/" target="_blank" class="link-btn btn">
-        
-        <img src="/assets/softmatcha-logo.png" alt="Project Page logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
-        
-        Project Page
-    </a></span>
+<span class="link-row"><a href="https://openreview.net/forum?id=Q6PAnqYVpo" target="_blank" class="link-btn btn">
+    <i class="fa-regular fa-file" style="margin-right: 0.15em;"></i>
+    OpenReview
+  </a><a href="https://arxiv.org/abs/2503.03703" target="_blank" class="link-btn btn">
+    <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    arXiv
+  </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:qjMakFHDy7sC" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
+    Google Scholar
+  </a><a href="https://softmatcha.github.io/v1/" target="_blank" class="link-btn btn">
+    <img src="/assets/softmatcha-logo.png" alt="プロジェクトページ logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
+    プロジェクトページ
+  </a></span>
+
 
 
     </li>
