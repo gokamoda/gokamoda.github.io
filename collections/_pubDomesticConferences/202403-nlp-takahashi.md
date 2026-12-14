@@ -32,5 +32,5 @@ awards:
       candidates: 427
     first_author_recipient: true
     include_in_awards: false
-    url: "https://www.anlp.jp/nlp2025/award.html"
+    url: "https://www.anlp.jp/nlp2024/award.html"
 ---
