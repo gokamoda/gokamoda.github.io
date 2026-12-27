@@ -14,7 +14,6 @@ authors:
 year: 2026
 month: 11
 pages:
-presentation: "Poster"
 links:
   - name: "ACL Anthology"
     url: "https://aclanthology.org/2026.emnlp-main.1366/"
