@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://gokamoda.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://gokamoda.github.io/" rel="alternate" type="text/html" /><updated>2026-12-14T23:10:57+00:00</updated><id>https://gokamoda.github.io/feed.xml</id><title type="html">Go Kamoda</title><subtitle>This is Go Kamoda&apos;s profile page. He is a Ph.D. Student of SOKENDAI at NINJAL, researching computational linguistics and natural language processing. Checkout for his publications, posts, and more.</subtitle><author><name>Go Kamoda</name><email>gokamoda@gmail.com</email></author><entry><title type="html">✅ Paper accepted to Findings of EACL 2027</title><link href="https://gokamoda.github.io/news/eacl2027-findings-accept/" rel="alternate" type="text/html" title="✅ Paper accepted to Findings of EACL 2027" /><published>2026-11-13T00:00:00+00:00</published><updated>2026-11-13T00:00:00+00:00</updated><id>https://gokamoda.github.io/news/eacl2027-findings-accept</id><content type="html" xml:base="https://gokamoda.github.io/news/eacl2027-findings-accept/"><![CDATA[<p>We are pleased to announce that our paper has been accepted to Findings of EACL 2027.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://gokamoda.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://gokamoda.github.io/" rel="alternate" type="text/html" /><updated>2026-12-27T01:29:58+00:00</updated><id>https://gokamoda.github.io/feed.xml</id><title type="html">Go Kamoda</title><subtitle>This is Go Kamoda&apos;s profile page. He is a Ph.D. Student of SOKENDAI at NINJAL, researching computational linguistics and natural language processing. Checkout for his publications, posts, and more.</subtitle><author><name>Go Kamoda</name><email>gokamoda@gmail.com</email></author><entry><title type="html">✅ Paper accepted to Findings of EACL 2027</title><link href="https://gokamoda.github.io/news/eacl2027-findings-accept/" rel="alternate" type="text/html" title="✅ Paper accepted to Findings of EACL 2027" /><published>2026-11-13T00:00:00+00:00</published><updated>2026-11-13T00:00:00+00:00</updated><id>https://gokamoda.github.io/news/eacl2027-findings-accept</id><content type="html" xml:base="https://gokamoda.github.io/news/eacl2027-findings-accept/"><![CDATA[<p>We are pleased to announce that our paper has been accepted to Findings of EACL 2027.</p>
 
 <div>
   <ul>
@@ -92,8 +92,6 @@ In
 <strong>It’s Not RoPE That Creates Sinks: The Role of Self-Concentration and Value-Non-Mixing in Attention</strong>.<br />
 In
 <i>The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)</i>.
-
-    <strong>(Poster)</strong>
 
 <br />
 
@@ -482,12 +480,12 @@ In
 <span class="link-row"><a href="https://aclanthology.org/2025.ijcnlp-short.36/" target="_blank" class="link-btn btn">
     <img src="/assets/acl-logo.svg" alt="ACL Anthology logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
     ACL Anthology
-  </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:Y0pCki6q_DkC" target="_blank" class="link-btn btn">
-    <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
-    Google Scholar
   </a><a href="https://arxiv.org/abs/2509.04432" target="_blank" class="link-btn btn">
     <img src="/assets/arxiv-logomark-small.svg" alt="arXiv logo" style="height: 1.2em; margin-right: 0.15em; vertical-align: middle;" />
     arXiv
+  </a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=ja&amp;user=6hqExwkAAAAJ&amp;sortby=pubdate&amp;citation_for_view=6hqExwkAAAAJ:Y0pCki6q_DkC" target="_blank" class="link-btn btn">
+    <i class="fa-brands fa-google-scholar" style="margin-right: 0.15em;"></i>
+    Google Scholar
   </a></span>
 
 
