@@ -8,6 +8,12 @@ search: false
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
+@media screen {
+  .page__content :is(ul, ol):not(nav *) {
+    padding-inline-start: 1.25em;
+  }
+}
+
 /*
  * Keep wide single pages full-width while reserving the right column for
  * their table of contents. The layout-qualified selector leaves splash pages
